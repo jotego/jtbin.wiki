@@ -1,4 +1,4 @@
-# MiSTer arcade cores
+### Arcade Cores
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * 1943
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
