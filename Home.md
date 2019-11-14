@@ -5,4 +5,5 @@
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * Popeye
+* [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Vulgus](https://github.com/jotego/jtbin/tree/master/mister/vulgus)
