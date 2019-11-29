@@ -1,6 +1,7 @@
 ### Arcade Cores
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
+* [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
