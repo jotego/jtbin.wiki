@@ -2,7 +2,7 @@
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
-* Black Tiger
+* [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * Double Dragon
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
