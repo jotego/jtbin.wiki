@@ -6,7 +6,7 @@
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * CAPCOM SYSTEM - CPS
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
-* Double Dragon 2
+* [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
