@@ -12,4 +12,5 @@
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * [Popeye](https://github.com/jotego/jtbin/tree/master/mister/popeye)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
+* [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
 * [Vulgus](https://github.com/jotego/jtbin/tree/master/mister/vulgus)
