@@ -4,7 +4,7 @@
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 * [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
-* CAPCOM SYSTEM - CPS
+* [CAPCOM SYSTEM 1 - CPS 1](https://github.com/jotego/jtbin/tree/master/mister/cps1)
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
 * [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
