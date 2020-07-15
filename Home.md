@@ -1,17 +1,22 @@
 ### Arcade Cores
+
+Each core has an independent repository for source under https://github.com/jotego. The links here are only for binary RBF files for MiSTer. The MiST and SiDi binaries can be found directly by browsing manually. Links in this wiki are provided to ease the work of automatic update scripts for MiSTer.
+
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 * [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
+* Bubble Bobble
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * Contra
+* Combat School
 * [CAPCOM SYSTEM 1 - CPS 1](https://github.com/jotego/jtbin/tree/master/mister/cps1)
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
 * [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
-* [Popeye](https://github.com/jotego/jtbin/tree/master/mister/popeye)
+* Popeye
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
 * [Vulgus](https://github.com/jotego/jtbin/tree/master/mister/vulgus)
