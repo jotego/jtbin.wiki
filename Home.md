@@ -2,6 +2,8 @@
 
 Each core has an independent repository for source under https://github.com/jotego. The links here are only for binary RBF files for MiSTer. The MiST and SiDi binaries can be found directly by browsing manually. Links in this wiki are provided to ease the work of automatic update scripts for MiSTer.
 
+Cores listed with no links are currently in beta phase and only available to Patreon subscribers. Popeye is available from its repository but I am currently not maintaining it.
+
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
