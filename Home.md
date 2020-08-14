@@ -8,7 +8,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 * [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
-* Bubble Bobble
+* [Bubble Bobble and Tokio](https://github.com/jotego/jtbin/tree/master/mister/bubl)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * Contra
 * Combat School
