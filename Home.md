@@ -19,6 +19,8 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * Popeye
+* [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
+* Street Fighter
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
