@@ -18,6 +18,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
+* [Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
 * Popeye
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * Street Fighter
