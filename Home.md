@@ -10,7 +10,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
 * [Bubble Bobble and Tokio](https://github.com/jotego/jtbin/tree/master/mister/bubl)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
-* Contra
+* [Contra](https://github.com/jotego/jtbin/tree/master/mister/contra)
 * Combat School
 * [CAPCOM SYSTEM 1 - CPS 1](https://github.com/jotego/jtbin/tree/master/mister/cps1)
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
@@ -22,7 +22,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * Labyrinth Runner/Trick Trap
 * Popeye
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
-* Street Fighter
+* [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
