@@ -14,6 +14,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * Combat School
 * [CAPCOM SYSTEM 1 - CPS 1](https://github.com/jotego/jtbin/tree/master/mister/cps1)
 * [CAPCOM SYSTEM 1.5 - CPS 1.5](https://github.com/jotego/jtbin/tree/master/mister/cps15)
+* CAPCOM SYSTEM 2
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
 * [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
