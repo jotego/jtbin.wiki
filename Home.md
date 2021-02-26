@@ -11,7 +11,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Bubble Bobble and Tokio](https://github.com/jotego/jtbin/tree/master/mister/bubl)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * [Contra](https://github.com/jotego/jtbin/tree/master/mister/contra)
-* Combat School
+* [Combat School](https://github.com/jotego/jtbin/tree/master/mister/comsc)
 * [CAPCOM SYSTEM 1 - CPS 1](https://github.com/jotego/jtbin/tree/master/mister/cps1)
 * [CAPCOM SYSTEM 1.5 - CPS 1.5](https://github.com/jotego/jtbin/tree/master/mister/cps15)
 * CAPCOM SYSTEM 2
