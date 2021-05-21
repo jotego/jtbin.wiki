@@ -21,7 +21,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * [Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
-* Labyrinth Runner/Trick Trap
+* [Labyrinth Runner/Trick Trap](https://github.com/jotego/jtbin/tree/master/mister/labrun)
 * Popeye
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
