@@ -25,6 +25,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * Popeye
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
+* [System 16](https://github.com/jotego/jtbin/tree/master/mister/s16)
 * [The Speed Rumbler](https://github.com/jotego/jtbin/tree/master/mister/rumble)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
