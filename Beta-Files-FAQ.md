@@ -1,8 +1,10 @@
 MiSTer has an expected folder/file structure for arcade systems:
 
-/_Arcade/*.mra        <-- MRA files go here
-/_Arcade/Cores/*.rbf  <-- RBF files to here
-/Games/MAME/*.zip     <-- ROM zip files go here
+Folder  |  Content
+--------|----------
+/_Arcade/*.mra        | MRA files
+/_Arcade/Cores/*.rbf  | RBF files
+/Games/MAME/*.zip     | ROM zip files, beta.zip
 
 ROM files contain the actual arcade game code (main program, graphics, sound, etc.).
 RBF files (FPGA cores) are responsible for configuring the FPGA to match the architecture of the desired arcade system.
@@ -14,9 +16,11 @@ Additional files are automatically created on a per-game basis in the following 
 
 Using Alien vs. Predator (Euro 940520).mra as an example:
 
-/Config/*.cfg         <-- General configuration settings (avsp.cfg, avsp_gamma.cfg, avsp_scaler.cfg, avsp_volume.cfg)
-/Config/Inputs/*.map  <-- Input mappings for each controller based on VID_PID (avsp_input_0f0d_0086_v3.map)
-/Config/NVRAM/*.nvm   <-- Test Menu EEPROM contents (Alien vs. Predator (Euro 940520).nvm)
+Files | Use
+------|-----
+/Config/*.cfg         | General configuration settings (avsp.cfg, avsp_gamma.cfg, avsp_scaler.cfg, avsp_volume.cfg)
+/Config/Inputs/*.map  | Input mappings for each controller based on VID_PID (avsp_input_0f0d_0086_v3.map)
+/Config/NVRAM/*.nvm   | Test Menu EEPROM contents (Alien vs. Predator (Euro 940520).nvm)
 
 It is a good practice to regularly remove old .cfg, .map, and .nvm files specific to CPS-2 games that are left behind by 
 previous versions of the core while it is still in beta and undergoing regular changes. These older files could cause 
@@ -48,16 +52,15 @@ not able to be downloaded or updated through update scripts.
 
 
 
-= Troubleshooting =
+## Troubleshooting 
 
 First and foremost, ensure that the main MiSTer system files are updated. Use the official updater script or the Update_All 
 script package before proceeding, as this has been known to resolve some issues.
 
 Below are some common problems some people have experienced.
 
-============================================================================================================================
-I try to launch a game, but it keeps sending me back to the main MiSTer Menu.
-============================================================================================================================
+### I try to launch a game, but it keeps sending me back to the main MiSTer Menu.
+
 
 This could indicate a problem with the core (*.rbf) not being present or in the proper location, or there are multiple 
 versions of the core present in that location.
@@ -65,9 +68,7 @@ versions of the core present in that location.
 Make sure the RBF file is placed in /_Arcade/Cores. If multiple cores exist (same name, but different dates in the file 
 name), remove all but the one with the most recent date in the file name (jtcps2_YYYYMMDD.rbf).
 
-============================================================================================================================
-I try to launch a game, but I just get a black screen. I am still able to open and navigate the OSD though.
-============================================================================================================================
+### I try to launch a game, but I just get a black screen. I am still able to open and navigate the OSD though.
 
 NOTE: As of MiSTer_20210329, a ROM loading status screen for arcade cores has been added to indicate the progress of
 assembling and loading the ROMs into memory. When you launch an MRA and everything is working properly, you should briefly
@@ -96,9 +97,7 @@ with a few ROMs inside it, move those ROMs to the folder where the main ones are
 If you do have ROMs located in a folder that differs from an update script's default download location, it may be best to 
 simply move all of your existing ROMs to that folder to prevent this from happening again in the future.
 
-============================================================================================================================
-I try to launch a game, but I get corrupt/distorted/garbled graphics.
-============================================================================================================================
+###I try to launch a game, but I get corrupt/distorted/garbled graphics.
 
 There are a few reasons why this could happen:
 
@@ -116,9 +115,7 @@ library (if you only have a 32 MB SDRAM module). As support for more games is ad
 will increase, and unfortunately many games exceed what is possible with 32 MB. The only solution in this case is to upgrade 
 to a 64 MB or 128 MB SDRAM module.
 
-============================================================================================================================
-I am not able to map some or all of the buttons on my controller.
-============================================================================================================================
+### I am not able to map some or all of the buttons on my controller.
 
 This could be caused by a corrupt input mapping configuration file (*.map) in the /Config/Inputs folder.
 
@@ -130,11 +127,8 @@ problems with in the file name.
 
 Finally, remap your controls in the OSD while the game is running.
 
-============================================================================================================================
-I do not hear any sound during demo/attract mode, but I hear them while playing the game.
 
-The screen is flipped upside down for vertical games.
-============================================================================================================================
+### I do not hear any sound during demo/attract mode, but I hear them while playing the game.... The screen is flipped upside down for vertical games.
 
 Games shipped from the factory with certain default settings, but these can be changed in the game's Test Menu.
 
@@ -165,9 +159,7 @@ Do this for any other 'soft' DIP switch changes in those games as well, such as 
 
 NOTE: NVRAM files between MiSTer (*.nvm) and MAME (eeprom) are compatible with each other.
 
-============================================================================================================================
-The Update_All MAME-Getter script is not downloading ROMs for MRAs that I have manually copied to MiSTer.
-============================================================================================================================
+### The Update_All MAME-Getter script is not downloading ROMs for MRAs that I have manually copied to MiSTer.
 
 The Update_All script package will download cores and MRAs from publicly-accessible respositories, but while the CPS-2 core 
 is in closed beta, these files must be manually copied from the zip files made available through Patreon posts. Some users
