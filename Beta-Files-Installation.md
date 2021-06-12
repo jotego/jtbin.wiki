@@ -1,4 +1,4 @@
-MiSTerFPGA CPS-2 Beta Core (20210319) Installation Tutorial. Please remember to support jotego during development of the CPS-2 core.
+# MiSTerFPGA CPS-2 Beta Core Installation Tutorial
 
 Step 1:
 
@@ -36,8 +36,5 @@ You can edit your sd card on your operating system, ftp, or ssh. This tutorial m
 
 Replace all of the files in "_Arcade/_CPS-2", "_Arcade/cores", and "Config/NVRAM" weekly as stated above and shown in the video. Once the core is public and placed into jtbin, remove the "_Arcade/_CPS-2" folder.
 
-Video Tutorial:
-https://youtu.be/DcvbztNpSAE
-
-Video Tutorial Update (20210326):
-https://youtu.be/HGwgZP1a2dc
+* [Video Tutorial](https://youtu.be/DcvbztNpSAE)
+* [Video Tutorial Update (20210326)](https://youtu.be/HGwgZP1a2dc)
