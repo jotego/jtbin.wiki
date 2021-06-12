@@ -1,5 +1,3 @@
-# MiSTerFPGA CPS-2 Beta Core Installation Tutorial
-
 Step 1:
 
 Remove all jtcps2_2021XXXX.rbf files and all CPS-2 mra files that have been published prior to 20210319 from your current sd card. This step is critical. Please ensure to follow it.
