@@ -1,0 +1,3 @@
+[JTBIN](https://github.com/jotego/jtbin/) contains the latest updates for JT cores, including beta files. This means that it will change often and updates may not always be stable. This is the repository for beta testers and as such it has all novelties but also some risks.
+
+[JTBETA](https://github.com/JTFPGA/JTSTABLE/) follows the structure of JTBIN but it only contains proven RBF and MRA files. Files there are usually older and may lack a new feature or have an old bug. JTSTABLE is recommended for fresh installations, particularly offline installations that are not easy to update.
