@@ -1,3 +1,15 @@
+# Using update_all for beta releases
+
+[Update_all](https://github.com/theypsilon/Update_All_MiSTer) is a tool that takes care of most of your update needs in MiSTer FPGA. It can be used to download the beta files automatically.
+
+1. Configure update_all to enable the betas as shown in this [video](https://youtu.be/alcKBAxl82k).
+2. Run update_all
+3. Once a month copy the file beta.zip from Patreon/Discord to the *games/mame* folder
+
+Look for the new games in the *Arcade* folder. Sometimes games in beta phase may get a game in the *Arcade/alternatives* folder supported before the main title is, for instance, **Wonder Boy 3** was released under *Arcade/alternatives* before released directly under *Arcade* 
+
+# MiSTer Folders
+
 MiSTer has an expected folder/file structure for arcade systems:
 
 Folder  |  Content
@@ -9,8 +21,6 @@ Folder  |  Content
 ROM files contain the actual arcade game code (main program, graphics, sound, etc.).
 RBF files (FPGA cores) are responsible for configuring the FPGA to match the architecture of the desired arcade system.
 MRA files are primarily responsible for instructing the core how to load the ROM data in the expected order.
-
-
 
 Additional files are automatically created on a per-game basis in the following locations as settings are changed and saved.
 
@@ -31,8 +41,6 @@ IMPORTANT: Removing files in any of those locations that are not specific to CPS
 MiSTer itself. Please make regular backups of MiSTer's micro SD card (or certain folders such as the /Config folder) in 
 case something goes wrong.
 
-
-
 The CPS-2 core features real-time decryption and expects original encrypted MAME ROMs. Decrypted ROMs (Avalaunch, Phoenix 
 Edition, etc.) are not supported, but support for them may be added in the future when the core is more mature.
 
@@ -50,16 +58,14 @@ https://github.com/theypsilon/Update_All_MiSTer
 NOTE: While CPS-2 is in closed beta stage, it is offered as Patreon-only releases. During this time, the cores and MRAs are 
 not able to be downloaded or updated through update scripts.
 
-
-
-## Troubleshooting 
+# Troubleshooting 
 
 First and foremost, ensure that the main MiSTer system files are updated. Use the official updater script or the Update_All 
 script package before proceeding, as this has been known to resolve some issues.
 
 Below are some common problems some people have experienced.
 
-### I try to launch a game, but it keeps sending me back to the main MiSTer Menu.
+## I try to launch a game, but it keeps sending me back to the main MiSTer Menu.
 
 
 This could indicate a problem with the core (*.rbf) not being present or in the proper location, or there are multiple 
@@ -68,7 +74,7 @@ versions of the core present in that location.
 Make sure the RBF file is placed in /_Arcade/Cores. If multiple cores exist (same name, but different dates in the file 
 name), remove all but the one with the most recent date in the file name (jtcps2_YYYYMMDD.rbf).
 
-### I try to launch a game, but I just get a black screen. I am still able to open and navigate the OSD though.
+## I try to launch a game, but I just get a black screen. I am still able to open and navigate the OSD though.
 
 NOTE: As of MiSTer_20210329, a ROM loading status screen for arcade cores has been added to indicate the progress of
 assembling and loading the ROMs into memory. When you launch an MRA and everything is working properly, you should briefly
@@ -97,7 +103,7 @@ with a few ROMs inside it, move those ROMs to the folder where the main ones are
 If you do have ROMs located in a folder that differs from an update script's default download location, it may be best to 
 simply move all of your existing ROMs to that folder to prevent this from happening again in the future.
 
-###I try to launch a game, but I get corrupt/distorted/garbled graphics.
+## I try to launch a game, but I get corrupt/distorted/garbled graphics.
 
 There are a few reasons why this could happen:
 
@@ -115,7 +121,7 @@ library (if you only have a 32 MB SDRAM module). As support for more games is ad
 will increase, and unfortunately many games exceed what is possible with 32 MB. The only solution in this case is to upgrade 
 to a 64 MB or 128 MB SDRAM module.
 
-### I am not able to map some or all of the buttons on my controller.
+## I am not able to map some or all of the buttons on my controller.
 
 This could be caused by a corrupt input mapping configuration file (*.map) in the /Config/Inputs folder.
 
@@ -128,7 +134,7 @@ problems with in the file name.
 Finally, remap your controls in the OSD while the game is running.
 
 
-### I do not hear any sound during demo/attract mode, but I hear them while playing the game.... The screen is flipped upside down for vertical games.
+## I do not hear any sound during demo/attract mode, but I hear them while playing the game.... The screen is flipped upside down for vertical games.
 
 Games shipped from the factory with certain default settings, but these can be changed in the game's Test Menu.
 
@@ -159,7 +165,7 @@ Do this for any other 'soft' DIP switch changes in those games as well, such as 
 
 NOTE: NVRAM files between MiSTer (*.nvm) and MAME (eeprom) are compatible with each other.
 
-### The Update_All MAME-Getter script is not downloading ROMs for MRAs that I have manually copied to MiSTer.
+## The Update_All MAME-Getter script is not downloading ROMs for MRAs that I have manually copied to MiSTer.
 
 The Update_All script package will download cores and MRAs from publicly-accessible respositories, but while the CPS-2 core 
 is in closed beta, these files must be manually copied from the zip files made available through Patreon posts. Some users
