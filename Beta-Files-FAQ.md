@@ -188,3 +188,12 @@ If you are using FileZilla:
 
 - Server -> Force Showing Hidden Files
 
+### Where can I find the file beta.zip?
+
+This file is published once a month in a Patreon post. It is also available in the #beta-files channel of the discord server JTFPGA.
+
+### How can I access the discord server JTFPGA?
+
+* If you are a Patreon member, follow [these instructions](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
+* If you are not a Patreon member, you can still access the [public channel](https://discord.gg/ebarVjaw3x)
+
