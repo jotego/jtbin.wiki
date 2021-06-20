@@ -55,9 +55,6 @@ ROMs are downloaded by the MAME-Getter script, which is part of the Update_All s
 
 https://github.com/theypsilon/Update_All_MiSTer
 
-NOTE: While CPS-2 is in closed beta stage, it is offered as Patreon-only releases. During this time, the cores and MRAs are 
-not able to be downloaded or updated through update scripts.
-
 # Troubleshooting 
 
 First and foremost, ensure that the main MiSTer system files are updated. Use the official updater script or the Update_All 
