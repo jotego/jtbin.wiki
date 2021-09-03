@@ -23,6 +23,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * [Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
 * [Labyrinth Runner/Trick Trap](https://github.com/jotego/jtbin/tree/master/mister/labrun)
+* [MX5000/Flak Attack](https://github.com/jotego/jtbin/tree/master/mister/mx5k)
 * Popeye
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
