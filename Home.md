@@ -19,6 +19,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
 * [Exed Exes](https://github.com/jotego/jtbin/tree/master/mister/exed)
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
+* [Fast Lane](https://github.com/jotego/jtbin/tree/master/mister/flane)
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * [Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
