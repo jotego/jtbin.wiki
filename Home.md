@@ -32,6 +32,8 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [System 16A - FD1094](https://github.com/jotego/jtbin/tree/master/mister/s16a2)
 * [System 16B](https://github.com/jotego/jtbin/tree/master/mister/s16b)
 * [System 16B - FD1089](https://github.com/jotego/jtbin/tree/master/mister/s16b1)
+* [System 16B - 8123 encryption](https://github.com/jotego/jtbin/tree/master/mister/s16b2)
+* [System 16B - i8751 protection](https://github.com/jotego/jtbin/tree/master/mister/s16b3)
 * [The Speed Rumbler](https://github.com/jotego/jtbin/tree/master/mister/rumble)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
