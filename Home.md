@@ -1,3 +1,4 @@
+![](Arcade-Cores-Top) <!-- DON'T REMOVE THIS LINE! -->
 ### Arcade Cores
 
 Each core has an independent repository for source under https://github.com/jotego. The links here are only for binary RBF files for MiSTer. The MiST and SiDi binaries can be found directly by browsing manually. Links in this wiki are provided to ease the work of automatic update scripts for MiSTer.
@@ -40,3 +41,4 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
 * [Vulgus](https://github.com/jotego/jtbin/tree/master/mister/vulgus)
+![](Arcade-Cores-Bottom) <!-- DON'T REMOVE THIS LINE! -->
