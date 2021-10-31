@@ -18,7 +18,7 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [CAPCOM SYSTEM 2](https://github.com/jotego/jtbin/tree/master/mister/cps2)
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
 * [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
-* [Dragon Ninja](https://github.com/jotego/jtbin/tree/master/mister/ninja)
+* [Dragon Ninja/Heavy Barrel](https://github.com/jotego/jtbin/tree/master/mister/ninja)
 * [Exed Exes](https://github.com/jotego/jtbin/tree/master/mister/exed)
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
 * [Fast Lane](https://github.com/jotego/jtbin/tree/master/mister/flane)
