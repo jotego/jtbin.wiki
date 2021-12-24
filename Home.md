@@ -41,5 +41,6 @@ Cores listed with no links are currently in beta phase and only available to Pat
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
+* [Yie Ar Kungfu](https://github.com/jotego/jtbin/tree/master/mister/yiear)
 * [Vulgus](https://github.com/jotego/jtbin/tree/master/mister/vulgus)
 ![](Arcade-Cores-Bottom) <!-- DON'T REMOVE THIS LINE! -->
