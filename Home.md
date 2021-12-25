@@ -5,6 +5,8 @@ Each core has an independent repository for source under https://github.com/jote
 
 Cores listed with no links are currently in beta phase and only available to Patreon subscribers. Please check [these instructions to install beta cores](Beta-Files-FAQ).
 
+List of JOTEGO cores (some support many games)
+
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
