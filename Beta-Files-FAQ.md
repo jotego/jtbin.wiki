@@ -1,12 +1,28 @@
-# Using update_all for beta releases
+# Using update_all for beta releases (MiSTer)
 
 [Update_all](https://github.com/theypsilon/Update_All_MiSTer) is a tool that takes care of most of your update needs in MiSTer FPGA. It can be used to download the beta files automatically.
 
-1. Configure update_all to enable the betas as shown in this [video](https://youtu.be/alcKBAxl82k).
-2. Run update_all
-3. Once a month copy the file beta.zip from Patreon/Discord to the *games/mame* folder
+1. Download this [ZIP](https://github.com/theypsilon/Update_All_MiSTer/releases/latest/download/update_all.zip) file. Unzip it and copy update_all.sh to the /Scripts folder in your primary SD card.
+2. Power on MiSTer, bring up the OSD and press right. Select the _Scripts_ menu
+3. Select _update_all_ and press enter
+4. Press down to configure _update_all_
+5. Enable beta downloads as shown in this [video](https://youtu.be/alcKBAxl82k).
+6. Save the settings and keep on running _update_all_
+
+Manuall copy the file jtbeta.zip from [Patreon](https://patreon.com/topapate)/Discord to the *games/mame* folder. Do not unzip it. This file is occasionally updated (every ~2 months). Copy it again when needed.
 
 Look for the new games in the *Arcade* folder. Sometimes games in beta phase may get a game in the *Arcade/alternatives* folder supported before the main title is, for instance, **Wonder Boy 3** was released under *Arcade/alternatives* before released directly under *Arcade* 
+
+# Where is jtbeta.zip?
+
+This file can be found in many places:
+
+* The last [Patreon](https://patreon.com/topapate) post about a beta will always have the jtbeta.zip attached, even if it has not changed
+* The core zip files attached in Patreon already contain jtbeta.zip in the right subfolder (games/mame) so you don't need to copy it again if you install the core by unzipping it rather than _update_all_
+* The #betafiles channel of the JOTEGO Discord. [Link your Patreon and Discord accounts to get access](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
+* The jtbeta Github repository, if you are a [supporting JOTEGO via Github sponsors](https://github.com/sponsors/jotego)
+
+Please do not distribute jtbeta.zip. Sponsors and patrons are the way to keep research on arcade systems and new FPGA arcade cores development.
 
 # MiSTer Folders
 
