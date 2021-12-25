@@ -3,8 +3,8 @@
 [Update_all](https://github.com/theypsilon/Update_All_MiSTer) is a tool that takes care of most of your update needs in MiSTer FPGA. It can be used to download the beta files automatically.
 
 1. Download this [ZIP](https://github.com/theypsilon/Update_All_MiSTer/releases/latest/download/update_all.zip) file. Unzip it and copy update_all.sh to the /Scripts folder in your primary SD card.
-2. Power on MiSTer, bring up the OSD and press right. Select the _Scripts_ menu
-3. Select _update_all_ and press enter
+2. Power on MiSTer, bring up the OSD and press F12 (menu). Select the _Scripts_ item
+3. Navige to _update_all_ and press enter
 4. Press down to configure _update_all_
 5. Enable beta downloads as shown in this [video](https://youtu.be/alcKBAxl82k).
 6. Save the settings and keep on running _update_all_
