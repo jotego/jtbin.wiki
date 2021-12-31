@@ -33,6 +33,7 @@ List of JOTEGO cores (some support many games)
 * Popeye
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
+* [Super Basketball](https://github.com/jotego/jtbin/tree/master/mister/sbaskt)
 * [System 16A](https://github.com/jotego/jtbin/tree/master/mister/s16)
 * [System 16A - FD1094](https://github.com/jotego/jtbin/tree/master/mister/s16a2)
 * [System 16B](https://github.com/jotego/jtbin/tree/master/mister/s16b)
