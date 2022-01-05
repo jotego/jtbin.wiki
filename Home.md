@@ -31,6 +31,7 @@ List of JOTEGO cores (some support many games)
 * [Labyrinth Runner/Trick Trap](https://github.com/jotego/jtbin/tree/master/mister/labrun)
 * [MX5000/Flak Attack](https://github.com/jotego/jtbin/tree/master/mister/mx5k)
 * Popeye
+* [Robocop](https://github.com/jotego/jtbin/tree/master/mister/cop)
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
 * [Super Basketball](https://github.com/jotego/jtbin/tree/master/mister/sbaskt)
