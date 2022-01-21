@@ -29,6 +29,7 @@ List of JOTEGO cores (some support many games)
 * [Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
 * [Kicker/Shaolin's Road](https://github.com/jotego/jtbin/tree/master/mister/kicker)
 * [Labyrinth Runner/Trick Trap](https://github.com/jotego/jtbin/tree/master/mister/labrun)
+* [Mikie](https://github.com/jotego/jtbin/tree/master/mister/mikie)
 * [MX5000/Flak Attack](https://github.com/jotego/jtbin/tree/master/mister/mx5k)
 * Popeye
 * [Robocop](https://github.com/jotego/jtbin/tree/master/mister/cop)
