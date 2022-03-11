@@ -35,6 +35,7 @@ List of JOTEGO cores (some support many games)
 * Popeye
 * [Robocop](https://github.com/jotego/jtbin/tree/master/mister/cop)
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
+* [Sly Spy](https://github.com/jotego/jtbin/tree/master/mister/slyspy)
 * [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
 * [Super Basketball](https://github.com/jotego/jtbin/tree/master/mister/sbaskt)
 * [Super Basketball - encrypted](https://github.com/jotego/jtbin/tree/master/mister/sbask1)
