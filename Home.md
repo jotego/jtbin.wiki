@@ -33,6 +33,7 @@ List of JOTEGO cores (some support many games)
 * [Mikie](https://github.com/jotego/jtbin/tree/master/mister/mikie)
 * [MX5000/Flak Attack](https://github.com/jotego/jtbin/tree/master/mister/mx5k)
 * Popeye
+* [Road Fighter](https://github.com/jotego/jtbin/tree/master/mister/roadf)
 * [Robocop](https://github.com/jotego/jtbin/tree/master/mister/cop)
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Sly Spy](https://github.com/jotego/jtbin/tree/master/mister/slyspy)
