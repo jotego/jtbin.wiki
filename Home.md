@@ -51,5 +51,6 @@ List of JOTEGO cores (some support many games)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
 * [Yie Ar Kungfu](https://github.com/jotego/jtbin/tree/master/mister/yiear)
+* [Vigilante](https://github.com/jotego/jtbin/tree/master/mister/vigil)
 * [Vulgus](https://github.com/jotego/jtbin/tree/master/mister/vulgus)
 ![](Arcade-Cores-Bottom) <!-- DON'T REMOVE THIS LINE! -->
