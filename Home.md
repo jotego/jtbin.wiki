@@ -3,7 +3,7 @@
 
 Each core has an independent repository for source under https://github.com/jotego. The links here are only for binary RBF files for MiSTer. The MiST and SiDi binaries can be found directly by browsing manually. Links in this wiki are provided to ease the work of automatic update scripts for MiSTer.
 
-Cores listed with no links are currently in beta phase and only available to Patreon subscribers. Please check [these instructions to install beta cores](Beta-Files-FAQ).
+Cores listed with no links are currently in beta phase and only available to Patreon subscribers. Please check [these instructions to install beta cores](Beta-Files-FAQ). You can download all cores in a single zip file [here](https://github.com/jotego/jtcores_mister/archive/refs/heads/main.zip).
 
 List of JOTEGO cores (some support many games)
 
