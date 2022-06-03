@@ -33,8 +33,8 @@ List of JOTEGO cores (some support many games)
 * [Midnight Resistance](https://github.com/jotego/jtbin/tree/master/mister/midres)
 * [Mikie](https://github.com/jotego/jtbin/tree/master/mister/mikie)
 * [MX5000/Flak Attack](https://github.com/jotego/jtbin/tree/master/mister/mx5k)
-* Popeye
 * [Pang](https://github.com/jotego/jtbin/tree/master/mister/pang)
+* Popeye
 * [Rastan Saga](https://github.com/jotego/jtbin/tree/master/mister/rastan)
 * [Road Fighter/Hyper Sports](https://github.com/jotego/jtbin/tree/master/mister/roadf)
 * [Robocop](https://github.com/jotego/jtbin/tree/master/mister/cop)
