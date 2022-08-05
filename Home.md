@@ -36,6 +36,7 @@ List of JOTEGO cores (some support many games)
 * [Pang](https://github.com/jotego/jtbin/tree/master/mister/pang)
 * Popeye
 * [Rastan Saga](https://github.com/jotego/jtbin/tree/master/mister/rastan)
+* [Renegade](https://github.com/jotego/jtbin/tree/master/mister/kunio)
 * [Road Fighter/Hyper Sports](https://github.com/jotego/jtbin/tree/master/mister/roadf)
 * [Robocop](https://github.com/jotego/jtbin/tree/master/mister/cop)
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
