@@ -1,5 +1,3 @@
-# Analogue Pocket Cores
-
 The cores for the Analogue Pocket are located in the [pocket](https://github.com/jotego/jtbin/tree/master/pocket) folder. In order to use them you need to:
 
 1. Copy the **contents** of the pocket folder to the root of your SD card
