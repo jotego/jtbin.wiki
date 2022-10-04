@@ -1,7 +1,7 @@
 The cores for the Analogue Pocket are located in the [pocket](https://github.com/jotego/jtbin/tree/master/pocket) folder. In order to use them you need to:
 
 1. Copy the **contents** of the pocket folder to the root of your SD card
-2. Copy the dump of your arcade ROMs to the right folder
+2. Copy the file dump of your arcade ROMs to the right folder
 
 The step 2 can be tricky. Let's see what you need:
 
@@ -12,6 +12,6 @@ The step 2 can be tricky. Let's see what you need:
 5. Now run the mra tool as `mra my-mra-file`. That will create a .rom file
 6. Copy the .rom file to the folder `Assets/corename/common` in your SD card
 
-Now you're ready to trigger the core in the Pocket. Is this complicated? Yes. Could it be done easier? Yes. I hope someday Analogue will support MRA directly. For the time being, this is what we have.
+Now you're ready to trigger the core in the Pocket. Is this complicated? Yes. Could it be done easier? Yes. I hope someday Analogue will support MRA files directly. For the time being, this is what we have.
 
-Note that these FPGA cores are licensed to you to use only with software you are legally entitled to use. We do not support or endorse the use of illegal software.
+Note that these FPGA cores are licensed to use only with software you are legally entitled to. We do not support or endorse the use of illegal software.
