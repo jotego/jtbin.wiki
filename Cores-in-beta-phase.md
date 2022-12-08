@@ -20,6 +20,8 @@ This table keeps track of cores in beta since December 2022
 
 Core      | 1st beta  | Public release | Compatible games
 ----------|-----------|----------------|-----------------
-JTKIWI    |           |                | Inspector X
+JTKIWI    |  9-12-22  |                | Inspector X
 JTOUTRUN  |  4-11-22  |                | Out Run, Turbo Out Run
 JTSHANON  | 30-11-22  |                | Super Hang-On
+
+Cores already released for other platforms but that are coming new to the Pocket FPGA are not listed here, although those are also published first to patrons and then added to JTBIN. You can track the progress [here](https://github.com/jotego/jtframe/issues/78).
