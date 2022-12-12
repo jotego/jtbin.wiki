@@ -24,4 +24,4 @@ GitHub is a social network for [git](https://git-scm.com) repositories, not real
 
 Be careful: if you try to right click on the file name and choose _save to_, then you will get a HTML file saved in your disk instead of the actual file you're looking for.
 
-Another way of downloading files from JTBIN is to go to the [releases page](https://github.com/jotego/jtbin/releases) and get a zip file from it. Although these files are large, they are smaller than cloning the whole git repository and do not require installing git in your machine.
+Another way of downloading files from JTBIN is to go to the [releases page](https://github.com/jotego/jtbin/releases) and get a zip file from it. Although these files are large at least they do not require installing git in your machine.
