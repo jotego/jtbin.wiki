@@ -1,6 +1,6 @@
 The cores for the Analogue Pocket are located in the [pocket](https://github.com/jotego/jtbin/tree/master/pocket) folder. In order to use them you need to:
 
-1. Copy the **contents** of the pocket folder to the root of your SD card
+1. Copy the **contents** of the [pocket/raw](https://github.com/jotego/jtbin/tree/master/pocket/raw) folder to the root of your SD card
 2. Copy the file dump of your arcade ROMs to the right folder
 
 The step 2 can be tricky. Let's see what you need:
@@ -16,6 +16,12 @@ Now you're ready to trigger the core in the Pocket. Is this complicated? Yes. Co
 
 Note that these FPGA cores are licensed to use only with software you are legally entitled to. We do not support or endorse the use of illegal software.
 
+## Using ZIP Releases
+
+The folder [pocket/zip](https://github.com/jotego/jtbin/tree/master/pocket/zip) contains all the Pocket files in a single zip, for easy download. Look for the latest one. Note that the names contain the date in year-month-day format.
+
+Developer's note: there is a **zip** file for each git tag in the JTBIN repository.
+
 ## Downloading from GitHub
 
 GitHub is a social network for [git](https://git-scm.com) repositories, not really a file server. So the normal way to download files is to clone the whole repository. That is not convenient for grabbing a single file. In that case you have to navigate to the file you want in the browser, click on it and then use the **RAW** button to download it:
@@ -23,5 +29,3 @@ GitHub is a social network for [git](https://git-scm.com) repositories, not real
 ![imagen](https://user-images.githubusercontent.com/1863036/206970644-4a8faa2f-bf36-411e-a48b-0e2ce2bd6b64.png)
 
 Be careful: if you try to right click on the file name and choose _save to_, then you will get a HTML file saved in your disk instead of the actual file you're looking for.
-
-Another way of downloading files from JTBIN is to go to the [releases page](https://github.com/jotego/jtbin/releases) and get a zip file from it. Although these files are large at least they do not require installing git in your machine.
