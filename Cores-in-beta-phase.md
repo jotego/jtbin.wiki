@@ -23,6 +23,6 @@ Core      | 1st beta  | Public release | Compatible games
 JTKIWI    |  9-12-22  |                | Inspector X, Kageki
 JTOUTRUN  |  4-11-22  |                | Out Run, Turbo Out Run
 JTSHANON  | 30-11-22  |                | Super Hang-On
-JTKARNOV  | 23-12-22  |                | Karnov, Chelnov
+JTKARNOV  | 23-12-22  |                | Karnov, Chelnov, Wonder Planet
 
 Cores already released for other platforms but that are coming new to the Pocket FPGA are not listed here, although those are also published first to patrons and then added to JTBIN. You can track the progress [here](https://github.com/jotego/jtframe/issues/78).
