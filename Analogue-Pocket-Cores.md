@@ -18,9 +18,7 @@ Note that these FPGA cores are licensed to use only with software you are legall
 
 ## Using ZIP Releases
 
-The folder [pocket/zip](https://github.com/jotego/jtbin/tree/master/pocket/zip) contains all the Pocket files in a single zip, for easy download. Look for the latest one. Note that the names contain the date in year-month-day format.
-
-Developer's note: there is a **zip** file for each git tag in the JTBIN repository.
+The folder [pocket/zips](https://github.com/jotego/jtbin/tree/master/pocket/zips) contains each core in a separate zip file, for easy download. 
 
 ## Downloading from GitHub
 
