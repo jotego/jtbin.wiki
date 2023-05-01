@@ -25,7 +25,9 @@ JTOUTRUN         |  4-11-22  | 24-03-23       | Out Run, Turbo Out Run
 JTSHANON         | 30-09-22  | 31-10-22       | Super Hang-On
 JTKARNOV         | 23-12-22  |  3-02-23       | Karnov, Chelnov, Wonder Planet
 JTCOP  (Pocket)  | 03-02-23  | 24-03-23       | Robocop, etc.
-JTCPS1 (Pocket)  | 23-12-22  |                | SF2, Strider, etc.
+JTCPS1 (Pocket)  | 23-12-22  | 28-04-23       | SF2, Strider, etc.
 JTCPS2 (Pocket)  | 17-02-23  |                | SFA2, SFA3, etc.
+JTRASTAN (Pocket)| 28-04-23  |                | Rastan Saga
+JTCASTLE         | 14-04-23  |                | Haunted Castle
 
 Cores already released for other platforms but that are coming new to the Pocket FPGA are not listed here, although those are also published first to patrons and then added to JTBIN. You can track the progress [here](https://github.com/jotego/jtframe/issues/78).
