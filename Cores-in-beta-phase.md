@@ -30,4 +30,4 @@ JTCPS2 (Pocket)  | 17-02-23  |                | SFA2, SFA3, etc.
 JTRASTAN (Pocket)| 28-04-23  |                | Rastan Saga
 JTCASTLE         | 14-04-23  |                | Haunted Castle
 
-Cores already released for other platforms but that are coming new to the Pocket FPGA are not listed here, although those are also published first to patrons and then added to JTBIN. You can track the progress [here](https://github.com/jotego/jtframe/issues/78).
+The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
