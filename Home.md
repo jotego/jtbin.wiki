@@ -9,6 +9,7 @@ List of JOTEGO cores (some support many games)
 
 * [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
+* [Aliens](https://github.com/jotego/jtbin/tree/master/mister/aliens)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 * [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
 * [Bubble Bobble and Tokio](https://github.com/jotego/jtbin/tree/master/mister/bubl)
