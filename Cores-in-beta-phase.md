@@ -20,7 +20,7 @@ This table keeps track of cores in beta since December 2022
 
 Core             | 1st beta  | Public release | Compatible games
 -----------------|-----------|----------------|-----------------
-JTKIWI           |  9-12-22  |                | Inspector X, Kageki
+JTKIWI           |  9-12-22  | 14-04-23       | Inspector X, Kageki
 JTOUTRUN         |  4-11-22  | 24-03-23       | Out Run, Turbo Out Run
 JTSHANON         | 30-09-22  | 31-10-22       | Super Hang-On
 JTKARNOV         | 23-12-22  |  3-02-23       | Karnov, Chelnov, Wonder Planet
