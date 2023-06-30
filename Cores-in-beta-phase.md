@@ -27,8 +27,8 @@ JTKARNOV         | 23-12-22  |  3-02-23       | Karnov, Chelnov, Wonder Planet
 JTCOP  (Pocket)  | 03-02-23  | 24-03-23       | Robocop, etc.
 JTCPS1 (Pocket)  | 23-12-22  | 28-04-23       | SF2, Strider, etc.
 JTCPS2 (Pocket)  | 17-02-23  |                | SFA2, SFA3, etc.
-JTRASTAN (Pocket)| 28-04-23  |                | Rastan Saga
-JTCASTLE         | 14-04-23  |                | Haunted Castle
+JTRASTAN (Pocket)| 28-04-23  | 30-06-23       | Rastan Saga
+JTCASTLE         | 14-04-23  | 30-06-23       | Haunted Castle
 JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Fighters
 JTBTIGER (Pocket)| 26-05-23  |                | Black Tiger
 JTS16B (Pocket)  | 23-06-23  |                | Golden Axe, E-SWAT, Altered Beast, etc.
