@@ -1,6 +1,4 @@
 #!/bin/bash
-sed -e
-
 CORE=$1
 TMP=`mktemp`
 grep "^* \[" Home.md > $TMP
