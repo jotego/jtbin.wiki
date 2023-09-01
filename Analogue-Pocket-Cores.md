@@ -27,3 +27,9 @@ GitHub is a social network for [git](https://git-scm.com) repositories, not real
 ![imagen](https://user-images.githubusercontent.com/1863036/206970644-4a8faa2f-bf36-411e-a48b-0e2ce2bd6b64.png)
 
 Be careful: if you try to right click on the file name and choose _save to_, then you will get a HTML file saved in your disk instead of the actual file you're looking for.
+
+## Beta cores
+
+Beta cores for the Pocket require the user to unzip the jtbeta.zip file found in Patreon in the `Assets/corename/common` folder of each core in beta. For instance, for the JTTWIN16 beta core (supporting _The Final Round_) the location will be `Assets/jttwin16/common`.
+
+Once the core is promoted to public, this step is no longer needed.
