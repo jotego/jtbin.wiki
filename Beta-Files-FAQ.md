@@ -13,6 +13,12 @@ Manuall copy the file jtbeta.zip from [Patreon](https://patreon.com/topapate)/Di
 
 Look for the new games in the *Arcade* folder. Sometimes games in beta phase may get a game in the *Arcade/alternatives* folder supported before the main title is, for instance, **Wonder Boy 3** was released under *Arcade/alternatives* before released directly under *Arcade* 
 
+## jtbeta.zip on the Analogue Pocket
+
+Beta cores for the Pocket require the user to unzip the jtbeta.zip file found in Patreon in the `Assets/corename/common` folder of each core in beta. For instance, for the JTTWIN16 beta core (supporting _The Final Round_) the location will be `Assets/jttwin16/common`.
+
+Once the core is promoted to public, this step is no longer needed.
+
 # Where is jtbeta.zip?
 
 This file can be found in many places:
