@@ -13,10 +13,10 @@ Cores have three versions:
 
 # Beta Keys
 
-Although JT cores are available on many FPGA systems, only two of them do have a relevant user base and support all of the cores. In order to distribute beta cores for patrons easily, the binary files are in [JTBIN](https://github.com/jotego/jtbin) but will require a key to be playable, as described above. Follow these instructions to install your key:
+Although JT cores are available on many FPGA systems, only two of them have a relevant user base and can support all cores. In order to distribute beta cores for patrons easily, the binary files are stored in [JTBIN](https://github.com/jotego/jtbin) but will require a key to be playable, as described above. Follow these instructions to install your key:
 
-- On MiSTer, copy the file jtbeta.zip from Patreon to the `/games/mame` folder of your SD card. Do not unzip it. If you have more than one _mame_ folder, the MiSTer may fail to find either the jtbeta file or the ROM files. So be careful about that. 
-- On the Pocket, you will need to unzip the file jtbeta.zip and get the _beta.bin_ from it. Copy _beta.bin_ to each `Assets/corename/common` folder. 
+- On **MiSTer**, copy the file jtbeta.zip from Patreon to the `/games/mame` folder of your SD card. Do not unzip it. If you have more than one _mame_ folder, the MiSTer may fail to find either the jtbeta file or the ROM files. So be careful about that. 
+- On the **Pocket**, you will need to unzip the file jtbeta.zip and get the _beta.bin_ from it. Copy _beta.bin_ to each `Assets/corename/common` folder. 
 
 ## Why the Pocket requires multiple copies of the same file?
 
