@@ -33,7 +33,8 @@ JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Figh
 JTBTIGER (Pocket)| 26-05-23  | 18-08-23       | Black Tiger
 JTS16B (Pocket)  | 23-06-23  | 22-09-23       | Golden Axe, E-SWAT, Altered Beast, etc.
 JTTMNT           | 18-08-23  |                | Teenage Mutant Ninja Turtles, MIA, Punkshot, etc.
-JTTORA (Pocket)  |  1-09-23  |                | Tiger Road
+JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
 JTTWIN16         |  1-09-23  |                | The Final Round
+JTNINJA (Pocket) | 06-09-23  |                | Bad Dudes vs Dragon Ninja / Heavy Barrel
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
