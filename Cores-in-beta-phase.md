@@ -26,7 +26,7 @@ JTSHANON         | 30-09-22  | 31-10-22       | Super Hang-On
 JTKARNOV         | 23-12-22  |  3-02-23       | Karnov, Chelnov, Wonder Planet
 JTCOP  (Pocket)  | 03-02-23  | 24-03-23       | Robocop, etc.
 JTCPS1 (Pocket)  | 23-12-22  | 28-04-23       | SF2, Strider, etc.
-JTCPS2 (Pocket)  | 17-02-23  |                | SFA2, SFA3, etc.
+JTCPS2 (Pocket)  | 17-02-23  | 27-10-23       | SFA2, SFA3, etc.
 JTRASTAN (Pocket)| 28-04-23  | 30-06-23       | Rastan Saga
 JTCASTLE         | 14-04-23  | 30-06-23       | Haunted Castle
 JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Fighters
@@ -36,5 +36,7 @@ JTTMNT           | 18-08-23  |                | Teenage Mutant Ninja Turtles, MI
 JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
 JTTWIN16         |  1-09-23  |                | The Final Round
 JTNINJA (Pocket) | 06-09-23  |                | Bad Dudes vs Dragon Ninja / Heavy Barrel
+JTCPS15 (Pocket) | 27-10-23  |                | The Punisher / Cadillacs and Dinosaurs
+JTBUBL (Pocket)  | 27-10-23  |                | Bubble Bobble / Tokio
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
