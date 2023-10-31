@@ -35,7 +35,7 @@ JTS16B (Pocket)  | 23-06-23  | 22-09-23       | Golden Axe, E-SWAT, Altered Beas
 JTSIMSON         | 11-08-23  |                | The Simpsons
 JTTMNT           | 18-08-23  |                | Teenage Mutant Ninja Turtles, MIA, Punkshot, etc.
 JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
-JTTWIN16         |  1-09-23  |                | The Final Round
+JTFROUND         |  1-09-23  |                | The Final Round
 JTNINJA (Pocket) | 06-09-23  |                | Bad Dudes vs Dragon Ninja / Heavy Barrel
 JTCPS15 (Pocket) | 27-10-23  |                | The Punisher / Cadillacs and Dinosaurs
 JTBUBL (Pocket)  | 27-10-23  |                | Bubble Bobble / Tokio
