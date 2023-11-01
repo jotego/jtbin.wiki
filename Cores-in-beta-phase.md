@@ -32,6 +32,7 @@ JTCASTLE         | 14-04-23  | 30-06-23       | Haunted Castle
 JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Fighters
 JTBTIGER (Pocket)| 26-05-23  | 18-08-23       | Black Tiger
 JTS16B (Pocket)  | 23-06-23  | 22-09-23       | Golden Axe, E-SWAT, Altered Beast, etc.
+JTS16A (Pocket)  |  8-07-23  |                | Alien Syndrome, etc.
 JTSIMSON         | 11-08-23  |                | The Simpsons
 JTTMNT           | 18-08-23  |                | Teenage Mutant Ninja Turtles, MIA, Punkshot, etc.
 JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
