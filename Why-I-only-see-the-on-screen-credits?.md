@@ -1,9 +1,9 @@
 # Unplayable?
 
-If you can see the core credits rolling through the screen but cannot play then:
+If you see the core credits rolling through the screen but cannot play then:
 
 1. If you cannot see the game attract mode behind the credits, then you are missing the game ROMs
-2. If you can see the game running then you are running a closed version of the core
+2. If you can see the game running but cannot insert coins then you are running a closed version of the core
 
 Cores have three versions:
 
@@ -13,11 +13,32 @@ Cores have three versions:
 
 # Beta Keys
 
-Although JT cores are available on many FPGA systems, only two of them have a relevant user base and can support all cores. In order to distribute beta cores for patrons easily, the binary files are stored in [JTBIN](https://github.com/jotego/jtbin) but will require a key to be playable, as described above. Follow these instructions to install your key:
+Although JT cores are available on many FPGA systems, only two of them have a relevant user base and can support all cores: the MiSTer FPGA and the Analog Pocket. These two systems receive beta cores and eventually, public files. In order to distribute beta cores for patrons easily, the binary files are stored in an open location: [JTBIN](https://github.com/jotego/jtbin). But, they will require a key to be playable, as described above. Follow these instructions to install your key:
 
 - On **MiSTer**, copy the file jtbeta.zip from Patreon to the `/games/mame` folder of your SD card. Do not unzip it. If you have more than one _mame_ folder, the MiSTer may fail to find either the jtbeta file or the ROM files. So be careful about that. 
 - On the **Pocket**, you will need to unzip the file jtbeta.zip and get the _beta.bin_ from it. Copy _beta.bin_ to each `Assets/corename/common` folder. 
 
+**Important**
+> Cores in beta phase are updated each time there is a beta key change. Old beta cores will not work with the new beta file and vice versa. If the beta file changes, make sure you update the cores as well!
+
+The beta key is only changed every 2-3 months, in order to reduce the burden of making manual changes to Patreon supporters.
+
+## A public MiSTer core is asking for a beta key!
+
+If you cannot play with a core that is supposed to be public, chances are you have a mix of old and new RBF files (the files that the FPGA load) in your MiSTer `_Arcade` folder. The easiest way around this is to simply delete the `_Arcade` folder and run the update script again, so you get a clean and fresh install.
+
 ## Why the Pocket requires multiple copies of the same file?
 
-_beta.bin_ is only required for cores in beta phase but it is easier to just copy it to all `Assets/*/common` folders. At some point, Analogue may release a firmware version that allows to have a single copy of the file, like on MiSTer. But for now, each core can only access files in its specific folder. That's why multiple copies are required.
+_beta.bin_ is only required for cores in beta phase but it is easier to just copy it to each `Assets/*/common` folders. At some point, Analogue may release a firmware version that allows to have a single copy of the file, like on MiSTer. But for now, each core can only access files in its specific folder. That's why multiple copies are required.
+
+Again, cores and the beta key file are synchronized. **If you mix an old core with a new beta or vice versa, it will not work.**
+
+## What is that missing ROM id(1) error about?
+
+That is an Analog Pocket message telling you the ROM file is missing. Check out the [Pocket installation guide](https://github.com/jotego/jtbin/wiki/Analogue-Pocket-Cores#installation-guide) to understand how to generate `.rom` files.
+
+## My Pocket gives me a firmware error
+
+Sometimes you may get an error in the Pocket that is not related to a missing ROM. This normally means that the files in the SD card are not consistent with each other. This may happen if your SD card got data corrupted (like when you pull the card off while the computer is still writing data). Copying the files over again from the PC should fix this.
+
+Sometimes the Pocket may just need a power cycle (turn off and on) in order to read the files properly. Try powering the device off, ejecting the SD card, injecting it, and then booting the system.
