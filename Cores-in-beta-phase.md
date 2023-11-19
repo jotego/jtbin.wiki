@@ -29,7 +29,7 @@ JTCPS1 (Pocket)  | 23-12-22  | 28-04-23       | SF2, Strider, etc.
 JTCPS2 (Pocket)  | 17-02-23  | 27-10-23       | SFA2, SFA3, etc.
 JTRASTAN (Pocket)| 28-04-23  | 30-06-23       | Rastan Saga
 JTCASTLE         | 14-04-23  | 30-06-23       | Haunted Castle
-JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Fighters
+JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Fighters, Gang Busters
 JTBTIGER (Pocket)| 26-05-23  | 18-08-23       | Black Tiger
 JTS16B (Pocket)  | 23-06-23  | 22-09-23       | Golden Axe, E-SWAT, Altered Beast, etc.
 JTS16A (Pocket)  |  8-07-23  |                | Alien Syndrome, etc.
