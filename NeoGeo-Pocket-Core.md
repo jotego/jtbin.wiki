@@ -5,5 +5,5 @@ This core is currently under alpha testing. This page collects some of the infor
 Title   | Boots    | Playable  | Crash? How?
 --------|----------|-----------|-------------
 NeoGeo Cup | Yes | Yes | 
-Cottong | Yes | Yes |
+Cotton  | Yes | Yes |
 Pocket Tennis | Yes | Yes |
