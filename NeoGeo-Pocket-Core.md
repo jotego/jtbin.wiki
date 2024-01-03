@@ -1,4 +1,4 @@
-This core is currently under alpha testing. This page collects some of the information derived from testing.
+This core is currently under alpha testing. This page collects some of the information derived from testing. See list of color games that are compatible with the B&W console in [Wikipedia](https://en.m.wikipedia.org/wiki/List_of_Neo_Geo_Pocket_Color_games)
 
 # Tested Games
 
