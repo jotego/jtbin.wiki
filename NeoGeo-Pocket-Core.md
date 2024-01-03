@@ -1,3 +1,4 @@
+
 This core is currently under alpha testing. This page collects some of the information derived from testing. See list of color games that are compatible with the B&W console in [Wikipedia](https://en.m.wikipedia.org/wiki/List_of_Neo_Geo_Pocket_Color_games)
 
 # Tested Games
@@ -62,4 +63,5 @@ This core is currently under alpha testing. This page collects some of the infor
 | [Samurai Shodown! 2](https://en.wikipedia.org/wiki/Samurai_Shodown!_2)                                                 | Yes      | Yes        |                                                                         | jtmiki    |
 | [Samurai Shodown!](https://en.m.wikipedia.org/wiki/Samurai_Shodown!)                                                   | Yes      | Yes        |                                                                         | atrac17   |
 | [Shanghai Mini](https://en.wikipedia.org/wiki/Shanghai_Mini)                                                           | No       | No         |blank screen                                                             | jtmiki    |
+| [Shōgi no Tatsujin](https://en.wikipedia.org/wiki/Sh%C5%8Dgi_no_Tatsujin:_Master_of_Syougi)                                                           | Yes       | Yes         |No music or sound                                                             | Toya    |
 | [SNK vs. Capcom: Match of the Millennium](https://en.m.wikipedia.org/wiki/SNK_vs._Capcom:_The_Match_of_the_Millennium) | Yes      | Yes        |                                                                         | atrac17   |
