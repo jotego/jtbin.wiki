@@ -1,4 +1,4 @@
-### Binary Files for JT FPGA cores
+# Binary Files for JT FPGA cores
 
 - The source code for these cores is at the [jtcores repository](https://github.com/jotego/jtcores)
 - [Cores in beta phase](https://github.com/jotego/jtbin/wiki/Cores-in-beta-phase) and only available to [Patreon subscribers](https://patreon.com/jotego)
