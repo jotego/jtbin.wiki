@@ -1,5 +1,46 @@
 # Binary Files for JT FPGA cores
 
 - The source code for these cores is at the [jtcores repository](https://github.com/jotego/jtcores)
-- [Cores in beta phase](https://github.com/jotego/jtbin/wiki/Cores-in-beta-phase) and only available to [Patreon subscribers](https://patreon.com/jotego)
 - Please check [these instructions to install beta cores](Beta-Files-FAQ). You can download all cores in a single zip file [here](https://github.com/jotego/jtcores_mister/archive/refs/heads/main.zip).
+
+# Cores in beta phase
+
+Cores are first available to [patrons](https://patreon.com/jotego) in a beta phase, which typically lasts one or two months. During that time, the FPGA rbf files which program the device are attached to a Patreon post. For MiSTer and Sockit, the files are also uploaded to JTBIN so the script _update_all_ can be used to retrieve them. MiSTer and Sockit require the user to copy the latest jtbeta.zip to their SD folder _games/mame_.
+
+The jtbeta.zip file is available in the Patreon post where the beta files and also in the #beta-files Discord channel. This file should not be unzipped. Simply copy it to _games/mame_. This file is only changed three or four times per year. If you unsubscribe from Patreon, disable JTPremium in the _update_all_ configuration or you may lose access to the beta cores you got during your subscription.
+
+
+Platform   | Beta files in    | jtbeta.zip needed
+-----------|------------------|-------------------
+MiSTer     | Patreon, JTBIN   | Yes (zipped)
+Pocket     | Patreon, JTBIN   | Yes (unzipped)
+MiST       | Patreon          | No
+SiDi       | Patreon          | No
+
+This table keeps track of cores in beta since December 2022
+
+Core             | 1st beta  | Public release | Compatible games
+-----------------|-----------|----------------|-----------------
+JTKIWI           |  9-12-22  | 14-04-23       | Inspector X, Kageki
+JTOUTRUN         |  4-11-22  | 24-03-23       | Out Run, Turbo Out Run
+JTSHANON         | 30-09-22  | 31-10-22       | Super Hang-On
+JTKARNOV         | 23-12-22  |  3-02-23       | Karnov, Chelnov, Wonder Planet
+JTCOP  (Pocket)  | 03-02-23  | 24-03-23       | Robocop, etc.
+JTCPS1 (Pocket)  | 23-12-22  | 28-04-23       | SF2, Strider, etc.
+JTCPS2 (Pocket)  | 17-02-23  | 27-10-23       | SFA2, SFA3, etc.
+JTRASTAN (Pocket)| 28-04-23  | 30-06-23       | Rastan Saga
+JTCASTLE         | 14-04-23  | 30-06-23       | Haunted Castle
+JTALIENS         | 12-05-23  |                | Aliens, Super Contra, Crime Fighters, Gang Busters, Thunder Cross
+JTBTIGER (Pocket)| 26-05-23  | 18-08-23       | Black Tiger
+JTS16B (Pocket)  | 23-06-23  | 22-09-23       | Golden Axe, E-SWAT, Altered Beast, etc.
+JTS16A (Pocket)  |  8-07-23  | 17-11-23       | Alien Syndrome, etc.
+JTSIMSON         | 11-08-23  |                | The Simpsons
+JTTMNT           | 18-08-23  |                | Teenage Mutant Ninja Turtles, MIA, Punkshot, etc.
+JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
+JTFROUND         |  1-09-23  | 17-11-23       | The Final Round
+JTNINJA (Pocket) | 06-09-23  | 17-11-23       | Bad Dudes vs Dragon Ninja / Heavy Barrel
+JTCPS15 (Pocket) | 27-10-23  |                | The Punisher / Cadillacs and Dinosaurs
+JTBUBL (Pocket)  | 27-10-23  |                | Bubble Bobble / Tokio
+JTSHOUSE         | 31-10-23  |                | Splatter House
+
+The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
