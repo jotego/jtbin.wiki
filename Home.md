@@ -1,7 +1,9 @@
 # Binary Files for JT FPGA cores
 
 - The source code for these cores is at the [jtcores repository](https://github.com/jotego/jtcores)
-- Please check [these instructions to install beta cores](Beta-Files-FAQ). You can download all cores in a single zip file [here](https://github.com/jotego/jtcores_mister/archive/refs/heads/main.zip).
+- Please check [these instructions to install beta cores](Beta-Files-FAQ). You can download all cores in a single zip file [here](https://github.com/jotego/jtcores_mister/archive/refs/heads/main.zip)
+- Please report core issues [here](https://github.com/jotego/jtcores/issues)
+- If you have questions about setting up the cores, please ask them in our Discord server. Joining our [Patreon](https://patreon.com/jotego) will give you access to our Discord server.
 
 # Cores in beta phase
 
