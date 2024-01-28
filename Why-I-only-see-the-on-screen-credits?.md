@@ -27,9 +27,9 @@ The beta key is only changed every 2-3 months, in order to reduce the burden of 
 
 If you cannot play with a core that is supposed to be public, chances are you have a mix of old and new RBF files (the files that the FPGA load) in your MiSTer `_Arcade` folder. The easiest way around this is to simply delete the `_Arcade` folder and run the update script again, so you get a clean and fresh install.
 
-## Why the Pocket requires multiple copies of the same file?
+## Location of _beta.bin_ on the Analogue Pocket
 
-_beta.bin_ is only required for cores in beta phase but it is easier to just copy it to each `Assets/*/common` folders. At some point, Analogue may release a firmware version that allows to have a single copy of the file, like on MiSTer. But for now, each core can only access files in its specific folder. That's why multiple copies are required.
+_beta.bin_ is only required for cores in beta phase but it is easier to just copy it to each `Assets/*/common` folders. Recently Analogue released a new firmware, version 2.0, that allows to have a single copy of the file in `Assets/jtpatreon/common`. If your Analogue Pocket is up to date, either the core or the _jtpatreon_ folders will work. If your device is using an old firmware version, you will need to have multiple copies of the file, one per each core.
 
 Again, cores and the beta key file are synchronized. **If you mix an old core with a new beta or vice versa, it will not work.**
 
