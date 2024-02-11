@@ -44,5 +44,6 @@ JTNINJA (Pocket) | 06-09-23  | 17-11-23       | Bad Dudes vs Dragon Ninja / Heav
 JTCPS15 (Pocket) | 27-10-23  |                | The Punisher / Cadillacs and Dinosaurs
 JTBUBL (Pocket)  | 27-10-23  |                | Bubble Bobble / Tokio
 JTSHOUSE         | 31-10-23  |                | Splatter House
+JTSIMSON (2)     |  9-02-24  |                | Parodius da! (2nd beta update)
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
