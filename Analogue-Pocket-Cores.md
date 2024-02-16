@@ -21,7 +21,7 @@ The step 2 can be tricky. Let's see what you need:
 
 1. You need a dump from your arcade PCB that follows the MAME names and it is packed in a zip file, just like MAME's
 2. Place that .zip file in a folder
-3. Get the [MRA](https://github.com/sebdel/mra-tools-c/tree/master/release) tool
+3. Get the [MRA](https://github.com/mist-devel/mra-tools-c/tree/master/release) tool
 4. Get the [MRA](https://github.com/jotego/jtbin/tree/master/mra) files for the game you want to convert
 5. Now run the mra tool as `mra my-mra-file`. That will create a .rom file
 6. Copy the .rom file to the folder `Assets/corename/common` in your SD card
