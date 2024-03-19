@@ -41,7 +41,7 @@ JTTMNT           | 18-08-23  |                | Teenage Mutant Ninja Turtles, MI
 JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
 JTFROUND         |  1-09-23  | 17-11-23       | The Final Round
 JTNINJA (Pocket) | 06-09-23  | 17-11-23       | Bad Dudes vs Dragon Ninja / Heavy Barrel
-JTCPS15 (Pocket) | 27-10-23  |                | The Punisher / Cadillacs and Dinosaurs
+JTCPS15 (Pocket) | 27-10-23  | 03-01-24       | The Punisher / Cadillacs and Dinosaurs
 JTBUBL (Pocket)  | 27-10-23  |   15-03-24     | Bubble Bobble / Tokio
 JTSHOUSE         | 31-10-23  |                | Splatter House
 JT1942 (Pocket)  | 22-12-23  |  1-03-24       | 1942, Vulgus, Exed Exes
