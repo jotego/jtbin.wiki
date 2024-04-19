@@ -51,6 +51,7 @@ JT1943 (Pocket)  |  1-03-24  |  29-03-24      | 1943
 JTMX5K (Pocket)  | 15-03-24  |  19-04-24      | MX 5000
 JTSHOUSE (2)     | 28-03-24  |                | Support for Galaga '88
 JTKCHAMP (Pocket)| 28-03-24  |                | Karate Champ
+JTCOMMND (Pocket)|  5-04-24  |                | Commando
 JTSHOUSE (3)     | 19-04-24  |                | Support for Pistol Daimyo, Dangerous Seed and Dragon Spirit
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
