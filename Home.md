@@ -36,22 +36,25 @@ JTALIENS         | 12-05-23  |  2-02-24       | Aliens, Super Contra, Crime Figh
 JTBTIGER (Pocket)| 26-05-23  | 18-08-23       | Black Tiger
 JTS16B (Pocket)  | 23-06-23  | 22-09-23       | Golden Axe, E-SWAT, Altered Beast, etc.
 JTS16A (Pocket)  |  8-07-23  | 17-11-23       | Alien Syndrome, etc.
-JTSIMSON         | 11-08-23  |                | The Simpsons
+JTSIMSON         | 11-08-23  |  1-05-24       | The Simpsons
 JTTMNT           | 18-08-23  | 19-04-24       | Teenage Mutant Ninja Turtles, MIA, Punkshot, etc.
-JTTORA (Pocket)  |  1-09-23  | 06-09-23       | Tiger Road
+JTTORA (Pocket)  |  1-09-23  |  6-09-23       | Tiger Road
 JTFROUND         |  1-09-23  | 17-11-23       | The Final Round
 JTNINJA (Pocket) | 06-09-23  | 17-11-23       | Bad Dudes vs Dragon Ninja / Heavy Barrel
-JTCPS15 (Pocket) | 27-10-23  | 03-01-24       | The Punisher / Cadillacs and Dinosaurs
+JTCPS15 (Pocket) | 27-10-23  |  3-01-24       | The Punisher / Cadillacs and Dinosaurs
 JTBUBL (Pocket)  | 27-10-23  | 15-03-24       | Bubble Bobble / Tokio
 JTSHOUSE         | 31-10-23  |                | Splatter House
 JT1942 (Pocket)  | 22-12-23  |  1-03-24       | 1942, Vulgus, Exed Exes
-JTSIMSON (2)     |  9-02-24  |                | Parodius da! (2nd beta update)
-JTSIMSON (3)     | 16-02-24  |                | Vendetta (3rd beta update)
+JTSIMSON (2)     |  9-02-24  |  1-05-24       | Parodius da! (2nd beta update)
+JTSIMSON (3)     | 16-02-24  |  1-05-24       | Vendetta (3rd beta update)
 JT1943 (Pocket)  |  1-03-24  |  29-03-24      | 1943
 JTMX5K (Pocket)  | 15-03-24  |  19-04-24      | MX 5000
 JTSHOUSE (2)     | 28-03-24  |                | Support for Galaga '88
-JTKCHAMP (Pocket)| 28-03-24  |                | Karate Champ
-JTCOMMND (Pocket)|  5-04-24  |                | Commando
+JTKCHAMP (Pocket)| 28-03-24  |  1-05-24       | Karate Champ
+JTCOMMND (Pocket)|  5-04-24  |  1-05-24       | Commando
 JTSHOUSE (3)     | 19-04-24  |                | Support for Pistol Daimyo, Dangerous Seed and Dragon Spirit
+JTS18  (1)       | 24-05-24  |                | Support for Shadow Dancer, Bloxeed
+JTS18  (2)       | 31-05-24  |                | Support for Alient Storm
+JTBIOCOM (Pocket)| 31-05-24  |                | Bionic Commando
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
