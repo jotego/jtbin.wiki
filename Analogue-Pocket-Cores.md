@@ -53,7 +53,7 @@ Once the core is promoted to public, this step is no longer needed.
 
 [Analogizer](https://github.com/RndMnkIII/Analogizer) is an Analogue Pocket compatible device used to generate different types of Analog Video output, and/or to make possible the use of SNAC controllers. JT cores are compatible with the use of Analogizer, in order to set your preferred configuration you will need to:
 
-1. Get the [configuration tool](https://github.com/jotego/jtcores/blob/master/modules/jtframe/bin/jt-crtcfg.py).
+1. Get the [configuration tool](https://github.com/jotego/jtcores/raw/master/modules/jtframe/bin/jt-crtcfg.py).
 2. Run it in a terminal using `python3 jt-crtcfg.py`
 3. A set of video options will appear. Type the letter of your preferred option an press Intro:
 ![image](https://github.com/user-attachments/assets/8e52301e-2635-4f95-ba61-a23004687219)
