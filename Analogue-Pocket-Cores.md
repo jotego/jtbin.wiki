@@ -43,6 +43,21 @@ GitHub is a social network for [git](https://git-scm.com) repositories, not real
 
 Be careful: if you try to right click on the file name and choose _save to_, then you will get a HTML file saved in your disk instead of the actual file you're looking for.
 
+## Using Analogizer with JT cores
+
+[Analogizer](https://github.com/RndMnkIII/Analogizer) is an Analogue Pocket compatible device used to generate different types of Analog Video output, and/or to make possible the use of SNAC controllers. As JT cores are compatible with the use of Analogizer, in order to set your preferred configuration you will need to:
+
+1. Get the [configuration tool](https://github.com/jotego/jtcores/blob/master/modules/jtframe/bin/jt-crtcfg.py).
+2. Run in the terminal using `python3 jt-crtcfg.py`
+3. A set of video options will appear. Type the letter of your preferred option an press Intro:
+![image](https://github.com/user-attachments/assets/8e52301e-2635-4f95-ba61-a23004687219)
+4. Options for SNAC controllers will appear. Select your preferred option and press Intro:
+
+     ![image](https://github.com/user-attachments/assets/4b4d5e41-2b3c-4e39-a5ed-cf293abc4efa)    
+5. Copy the generated .bin file to the folder `Assets/jtpatreon/common` in your SD card.
+
+Now you should be ready to use Pocket Analogizer!
+
 ## Beta cores
 
 Beta cores for the Pocket require the user to **unzip** the jtbeta.zip file found in Patreon in the `Assets/jtpatreon/common` folder.
