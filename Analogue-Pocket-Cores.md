@@ -4,6 +4,7 @@ The easiest way to install cores on an Analogue Pocket is to use third party upd
 
 - [Matt Pannella's Pocket updater](https://github.com/mattpannella/pocket-updater-utility)
 - [Retro Driven updater](https://github.com/RetroDriven/Pocket_Updater)
+- [theYpsilon's update_all script](https://github.com/theypsilon/Update_All_MiSTer)
 - [Reddit](https://www.reddit.com/r/AnaloguePocket/comments/xi369q/pocket_updater_windows_app/) thread about updaters
 
 If you get the error "Missing ROM Id [1]", it means that the core files are good but you are missing the system ROM information in the correct `.rom` format. The _Manual Installation_ section explains how to create these files from a MAME .zip file.
