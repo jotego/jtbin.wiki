@@ -63,3 +63,11 @@ Once the core is promoted to public, this step is no longer needed.
 5. Copy the generated .bin file to the folder `Assets/jtpatreon/common` in your SD card.
 
 Now you should be ready to use Pocket Analogizer!
+
+# Automatic Controller Assignment with Analogue Pocket
+
+As expected, using Analogue Pocket with JT Cores defaults Pocket controllers to player 1. However, if you wanted to add more external controllers (USB/SNAC) it might be confusing to check which controllers is assigned to which player. To solve this, **automatic controller assignment** has been added.
+
+How does it work?
+
+When you start running a game using a JT Core and you connect several controllers to your Pocket, the first one to press the action buttons will be assigned as Player 1, the next one will be Player 2, and so on until Player 4 is selected. Therefore, you won't have to worry about where you connect your controllers!
