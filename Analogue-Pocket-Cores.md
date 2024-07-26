@@ -64,7 +64,7 @@ Once the core is promoted to public, this step is no longer needed.
 
 Now you should be ready to use Pocket Analogizer!
 
-# Automatic Controller Assignment with Analogue Pocket
+# Automatic Controller Assignment
 
 As expected, using Analogue Pocket with JT Cores defaults Pocket controllers to player 1. However, if you wanted to add more external controllers (USB/SNAC) it might be confusing to check which controllers is assigned to which player. To solve this, **automatic controller assignment** has been added.
 
