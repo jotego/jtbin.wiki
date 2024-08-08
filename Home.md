@@ -56,6 +56,7 @@ JTSHOUSE (3)     | 19-04-24  |                | Support for Pistol Daimyo, Dange
 JTS18  (1)       | 24-05-24  |                | Support for Shadow Dancer, Bloxeed
 JTS18  (2)       | 31-05-24  |                | Support for Alient Storm
 JTBIOCOM (Pocket)| 31-05-24  |                | Bionic Commando
+JTFLANE (Pocket) |  5-06-24  |                | Fast Lane
 JTSLYSPY (Pocket)| 14-06-24  |                | Sly Spy/Boulder Dash
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
