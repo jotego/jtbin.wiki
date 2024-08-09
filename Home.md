@@ -43,20 +43,21 @@ JTFROUND         |  1-09-23  | 17-11-23       | The Final Round
 JTNINJA (Pocket) | 06-09-23  | 17-11-23       | Bad Dudes vs Dragon Ninja / Heavy Barrel
 JTCPS15 (Pocket) | 27-10-23  |  3-01-24       | The Punisher / Cadillacs and Dinosaurs
 JTBUBL (Pocket)  | 27-10-23  | 15-03-24       | Bubble Bobble / Tokio
-JTSHOUSE         | 31-10-23  |                | Splatter House
+JTSHOUSE         | 31-10-23  |  7-07-24       | Splatter House
 JT1942 (Pocket)  | 22-12-23  |  1-03-24       | 1942, Vulgus, Exed Exes
 JTSIMSON (2)     |  9-02-24  |  1-05-24       | Parodius da! (2nd beta update)
 JTSIMSON (3)     | 16-02-24  |  1-05-24       | Vendetta (3rd beta update)
 JT1943 (Pocket)  |  1-03-24  |  29-03-24      | 1943
 JTMX5K (Pocket)  | 15-03-24  |  19-04-24      | MX 5000
-JTSHOUSE (2)     | 28-03-24  |                | Support for Galaga '88
+JTSHOUSE (2)     | 28-03-24  |  7-07-24       | Support for Galaga '88
 JTKCHAMP (Pocket)| 28-03-24  |  1-05-24       | Karate Champ
 JTCOMMND (Pocket)|  5-04-24  |  1-05-24       | Commando
-JTSHOUSE (3)     | 19-04-24  |                | Support for Pistol Daimyo, Dangerous Seed and Dragon Spirit
+JTSHOUSE (3)     | 19-04-24  |  7-07-24       | Support for Pistol Daimyo, Dangerous Seed and Dragon Spirit
 JTS18  (1)       | 24-05-24  |                | Support for Shadow Dancer, Bloxeed
 JTS18  (2)       | 31-05-24  |                | Support for Alient Storm
-JTBIOCOM (Pocket)| 31-05-24  |                | Bionic Commando
-JTFLANE (Pocket) |  5-06-24  |                | Fast Lane
-JTSLYSPY (Pocket)| 14-06-24  |                | Sly Spy/Boulder Dash
+JTBIOCOM (Pocket)| 31-05-24  |  1-07-24       | Bionic Commando
+JTFLANE (Pocket) |  5-06-24  |  9-08-24       | Fast Lane
+JTSLYSPY (Pocket)| 14-06-24  |  9-08-24       | Sly Spy/Boulder Dash
+JTLABRUN (Pocket)|  9-08-24  |                | Trick Trap (Labyrinth Runner)
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
