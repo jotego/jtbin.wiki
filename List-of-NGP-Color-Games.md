@@ -36,7 +36,7 @@
 | Neo Cherry Master		|
 | Neo Derby Champ Dayoso		|
 | Neo Dragon's Wild		|
-| Neo Geo Gup '98 		|
+| Neo Geo Gup '98 Plus 		|
 | Neo Mystery Bonus		|
 | Neo Poke Pro Yakyu		|
 | Neo Turf Masters		|
@@ -53,7 +53,6 @@
 | Puzzle Link 2		|
 | Rockman Battle & Fighters		|
 | Samurai Shodown! 2		|
-| Shanghai Mini		|
 | Shogi no Tatsujin		|
 | SNK Gals' Fighters		|
 | SNK vs Capcom Card Fighter's Clash Capcom Ver.		|
