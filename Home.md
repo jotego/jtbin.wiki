@@ -60,7 +60,7 @@ JTFLANE (Pocket) |  5-06-24  |  9-08-24       | Fast Lane
 JTSLYSPY (Pocket)| 14-06-24  |  9-08-24       | Sly Spy/Boulder Dash
 JTS18 (3)        | 18-07-24  |                | Moonwalker
 JTRIDERS         | 27-07-24  |                | Sunset Riders
-JTLABRUN (Pocket)|  9-08-24  |                | Trick Trap (Labyrinth Runner)
+JTLABRUN (Pocket)|  9-08-24  |  6-08-24       | Trick Trap (Labyrinth Runner)
 JTCIRCUS         | 30-08-24  |                | Circus Charlie 
 JTNGPC           | 30-08-24  |                | NeoGeoPocket Color
 
