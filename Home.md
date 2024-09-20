@@ -61,7 +61,9 @@ JTSLYSPY (Pocket)| 14-06-24  |  9-08-24       | Sly Spy/Boulder Dash
 JTS18 (3)        | 18-07-24  |                | Moonwalker
 JTRIDERS         | 27-07-24  |                | Sunset Riders
 JTLABRUN (Pocket)|  9-08-24  |  6-08-24       | Trick Trap (Labyrinth Runner)
-JTCIRCUS         | 30-08-24  |                | Circus Charlie 
+JTCIRCUS         | 30-08-24  | 20-09-24       | Circus Charlie 
 JTNGPC           | 30-08-24  |                | NeoGeoPocket Color
+JTRUMBLE (Pocket)| 15-09-24  |                | The Speed Rumbler
+JTMIDRES (Pocket)| 20-09-24  |                | Midnight Resistance
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
