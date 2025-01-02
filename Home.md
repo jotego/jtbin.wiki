@@ -68,6 +68,6 @@ JTRUMBLE (Pocket)| 15-09-24  | 11-10-24       | The Speed Rumbler
 JTMIDRES (Pocket)| 20-09-24  |  8-11-24       | Midnight Resistance
 JTWC             |  8-11-24  | 31-12-24       | Tehkan World Cup
 JTFLSTORY        | 13-12-24  |                | The FairyLand Story
-JTTWIN16         | 31-12-24  |                | Dark (Evil) Adventure / 魔獣の王国
+JTTWIN16         | 31-12-24  |                | Dark Adventure / Devil World / 魔獣の王国
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
