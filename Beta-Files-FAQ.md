@@ -15,9 +15,7 @@ Look for the new games in the *Arcade* folder. Sometimes games in beta phase may
 
 ## jtbeta.zip on the Analogue Pocket
 
-Beta cores for the Pocket require the user to unzip the jtbeta.zip file found in Patreon in the `Assets/corename/common` folder of each core in beta. For instance, for the JTTWIN16 beta core (supporting _The Final Round_) the location will be `Assets/jttwin16/common`.
-
-Once the core is promoted to public, this step is no longer needed.
+Beta cores for the Pocket require the user to unzip the jtbeta.zip file found in Patreon in the `Assets/jtpatreon/common` folder of the SD card.
 
 # Where is jtbeta.zip?
 
