@@ -4,6 +4,7 @@
 - Please check [these instructions to install beta cores](Beta-Files-FAQ). You can download all cores in a single zip file [here](https://github.com/jotego/jtcores_mister/archive/refs/heads/main.zip)
 - Please report core issues [here](https://github.com/jotego/jtcores/issues)
 - If you have questions about setting up the cores, please ask them in our Discord server. Joining our [Patreon](https://patreon.com/jotego) will give you access to our Discord server.
+- Uptodate [list of supported games](https://github.com/jotego/jtbin/blob/master/game_list.md)
 
 # Cores in beta phase
 
