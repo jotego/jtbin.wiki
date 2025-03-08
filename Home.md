@@ -5,6 +5,7 @@
 - Please report core issues [here](https://github.com/jotego/jtcores/issues)
 - If you have questions about setting up the cores, please ask them in our Discord server. Joining our [Patreon](https://patreon.com/jotego) will give you access to our Discord server.
 - [List of supported games](https://github.com/jotego/jtbin/blob/master/game_list.md)
+- [Expected md5 checksum](https://github.com/jotego/jtbin/blob/master/md5.md) for .rom files used by non-MiSTer FPGA systems.
 
 # Cores in beta phase
 
