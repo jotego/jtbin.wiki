@@ -73,5 +73,11 @@ JTFLSTORY        | 13-12-24  |                | The FairyLand Story
 JTTWIN16         | 31-12-24  |                | Dark Adventure / Devil World / 魔獣の王国
 JTGAIDEN         |  3-01-25  |                | Ninja Gaiden / Shadow Warriors
 JTTWIN16 (2)     | 17-01-25  |                | Gradius 2/Vulcan Venture
+JTTWIN16 (3)     | 24-01-25  |                | Cue Brick
+JTFLSTORY(1)     |  7-02-25  |                | Typhoon Gal/Rumba Lumber
+JTFLSTORY(3)     | 21-02-25  |                | Victorious Nine
+JTFLSTORY(4)     |  1-03-25  |                | NY Captor (mouse support only)
+JTGAIDEN (2)     |  7-03-25  |                | Wild Fang
+JTGAIDEN (3)     | 14-03-25  |                | Strato Fighter/Raiga
 
 The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
