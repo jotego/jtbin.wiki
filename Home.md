@@ -68,12 +68,13 @@ JTNGPC           | 30-08-24  |                | NeoGeoPocket Color
 JTWWFSS          |  6-09-24  |  8-11-24       | WWWF SuperStars
 JTRUMBLE (Pocket)| 15-09-24  | 11-10-24       | The Speed Rumbler
 JTMIDRES (Pocket)| 20-09-24  |  8-11-24       | Midnight Resistance
+JTXMEN           | 11-10-24  | 21-03-25       | Konami's X-Men
 JTWC             |  8-11-24  | 31-12-24       | Tehkan World Cup
 JTFLSTORY        | 13-12-24  |                | The FairyLand Story
-JTTWIN16         | 31-12-24  |                | Dark Adventure / Devil World / 魔獣の王国
+JTTWIN16         | 31-12-24  | 21-03-25       | Dark Adventure / Devil World / 魔獣の王国
 JTGAIDEN         |  3-01-25  |                | Ninja Gaiden / Shadow Warriors
-JTTWIN16 (2)     | 17-01-25  |                | Gradius 2/Vulcan Venture
-JTTWIN16 (3)     | 24-01-25  |                | Cue Brick
+JTTWIN16 (2)     | 17-01-25  | 21-03-25       | Gradius 2/Vulcan Venture
+JTTWIN16 (3)     | 24-01-25  | 21-03-25       | Cue Brick
 JTFLSTORY(1)     |  7-02-25  |                | Typhoon Gal/Rumba Lumber
 JTFLSTORY(3)     | 21-02-25  |                | Victorious Nine
 JTFLSTORY(4)     |  1-03-25  |                | NY Captor (mouse support only)
