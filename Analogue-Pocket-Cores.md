@@ -66,8 +66,14 @@ Now you should be ready to use Pocket Analogizer!
 
 # Automatic Controller Assignment
 
-As expected, using Analogue Pocket with JT Cores defaults Pocket controllers to player 1. However, if you wanted to add more external controllers (USB/SNAC) it might be confusing to check which controllers is assigned to which player. To solve this, **automatic controller assignment** has been added.
+As expected, using Analogue Pocket with JT Cores defaults Pocket controllers to player 1. 
+However, if you wanted to add external controllers (either through USB, wireless or SNAC with Analogizer) it might be confusing to check which controller corresponds to which player.
+To solve this, **automatic controller assignment** has been added for JT Cores in the Analogue Pocket.
 
 How does it work?
 
-When you start running a game using a JT Core and you connect several controllers to your Pocket, the first one to press the action buttons will be assigned as Player 1, the next one will be Player 2, and so on until Player 4 is selected. Therefore, you won't have to worry about where you connect your controllers!
+First, have your controllers connected to your Analogue Pocket and start running a game using a JT Core. 
+Then, press the **action buttons** on the controller you want to be assigned as Player 1. After this, the next controller where the **action buttons** are pressed will be assigned as Player 2. In the same way, you will be able to connect a third and fourth controller to play as Players 3 and 4. 
+This way, it's easier to play with the controllers in whatever order you'd like!
+
+**NOTE** that inputs from your second, third and fourth controllers will be ignored **unless** you assign them to a player by pressing the **action buttons**. Until after they are assigned, possible inputs like direction or inserting coins are ignored.
