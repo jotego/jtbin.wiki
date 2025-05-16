@@ -75,11 +75,12 @@ JTTWIN16         | 31-12-24  | 21-03-25       | Dark Adventure / Devil World / é
 JTGAIDEN         |  3-01-25  |  4-04-25       | Ninja Gaiden / Shadow Warriors
 JTTWIN16 (2)     | 17-01-25  | 21-03-25       | Gradius 2/Vulcan Venture
 JTTWIN16 (3)     | 24-01-25  | 21-03-25       | Cue Brick
-JTFLSTORY(1)     |  7-02-25  |                | Typhoon Gal/Rumba Lumber
-JTFLSTORY(3)     | 21-02-25  |                | Victorious Nine
-JTFLSTORY(4)     |  1-03-25  |                | NY Captor (mouse support only)
+JTFLSTORY(1)     |  7-02-25  | 16-05-25       | Typhoon Gal/Rumba Lumber
+JTFLSTORY(3)     | 21-02-25  | 16-05-25       | Victorious Nine
+JTFLSTORY(4)     |  1-03-25  | 16-05-25       | NY Captor (mouse support only)
 JTGAIDEN (2)     |  7-03-25  |  4-04-25       | Wild Fang
 JTGAIDEN (3)     | 14-03-25  |  4-04-25       | Strato Fighter/Raiga
-JTFLSTORY(5)     |  4-04-25  |                | Bronx
-
-The Pocket FPGA is receiving older cores in beta form first. You can track the progress of porting cores from MiSTer to Pocket [here](https://github.com/jotego/jtframe/issues/78).
+JTFLSTORY(5)     |  4-04-25  | 16-05-25       | Bronx
+JTTHUNDR (1)     | 25-04-25  |                | Rolling Thunder
+JTTHUNDR (2)     |  9-05-25  |                | Sky Kid Deluxe
+JTTHUNDR (3)     | 16-05-25  |                | Hopping Mappy, Wonder Momo
