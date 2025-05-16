@@ -70,7 +70,7 @@ JTRUMBLE (Pocket)| 15-09-24  | 11-10-24       | The Speed Rumbler
 JTMIDRES (Pocket)| 20-09-24  |  8-11-24       | Midnight Resistance
 JTXMEN           | 11-10-24  | 21-03-25       | Konami's X-Men
 JTWC             |  8-11-24  | 31-12-24       | Tehkan World Cup
-JTFLSTORY        | 13-12-24  |                | The FairyLand Story
+JTFLSTORY        | 13-12-24  | 16-05-25       | The FairyLand Story
 JTTWIN16         | 31-12-24  | 21-03-25       | Dark Adventure / Devil World / 魔獣の王国
 JTGAIDEN         |  3-01-25  |  4-04-25       | Ninja Gaiden / Shadow Warriors
 JTTWIN16 (2)     | 17-01-25  | 21-03-25       | Gradius 2/Vulcan Venture
