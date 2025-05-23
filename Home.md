@@ -84,3 +84,4 @@ JTFLSTORY(5)     |  4-04-25  | 16-05-25       | Bronx
 JTTHUNDR (1)     | 25-04-25  |                | Rolling Thunder
 JTTHUNDR (2)     |  9-05-25  |                | Sky Kid Deluxe
 JTTHUNDR (3)     | 16-05-25  |                | Hopping Mappy, Wonder Momo
+JTPACLAN         | 23-05-25  |                | Pac-Land
