@@ -23,7 +23,6 @@ This file can be found in many places:
 
 * The last [Patreon](https://patreon.com/topapate) post about a beta will always have the jtbeta.zip attached, even if it has not changed
 * The core zip files attached in Patreon already contain jtbeta.zip in the right subfolder (games/mame) so you don't need to copy it again if you install the core by unzipping it rather than _update_all_
-* The #betafiles channel of the JOTEGO Discord. [Link your Patreon and Discord accounts to get access](https://support.patreon.com/hc/en-us/articles/212052266-Get-my-Discord-role)
 * The jtbeta Github repository, if you are a [supporting JOTEGO via Github sponsors](https://github.com/sponsors/jotego)
 
 Please do not distribute jtbeta.zip. Sponsors and patrons are the way to keep research on arcade systems and new FPGA arcade cores development.
