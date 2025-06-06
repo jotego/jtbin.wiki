@@ -85,3 +85,5 @@ JTTHUNDR (1)     | 25-04-25  |                | Rolling Thunder
 JTTHUNDR (2)     |  9-05-25  |                | Sky Kid Deluxe
 JTTHUNDR (3)     | 16-05-25  |                | Hopping Mappy, Wonder Momo
 JTPACLAN         | 23-05-25  |                | Pac-Land
+JTTHUNDR (4)     | 30-05-25  |                | Genpei, The Return of Ishtar
+JTTHUNDR (5)     |  6-06-25  |                | Metro Cross
