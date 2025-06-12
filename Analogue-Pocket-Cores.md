@@ -77,3 +77,11 @@ Then, press the **action buttons** on the controller you want to be assigned as 
 This way, it's easier to play with the controllers in whatever order you'd like!
 
 **NOTE** that inputs from your second, third and fourth controllers will be ignored **unless** you assign them to a player by pressing the **action buttons**. Until after they are assigned, possible inputs like direction or inserting coins are ignored.
+
+# NGP Color Games
+
+For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores, you will need the following files: 
+
+* Copy the new beta.bin to Assets/jtpatreon/common (only for jtngpc)
+* Put your NGP firmware in Assets/jtngp/common/ngp.rom
+* Games should go in the same Assets/jtngp/common folder
