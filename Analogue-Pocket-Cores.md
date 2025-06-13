@@ -83,5 +83,5 @@ This way, it's easier to play with the controllers in whatever order you'd like!
 For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores, you will need the following files: 
 
 * Copy the new beta.bin to Assets/jtpatreon/common (only for jtngpc)
-* Put your NGP firmware in Assets/jtngp/common/ngp.rom
-* Games should go in the same Assets/jtngp/common folder
+* Put your NGP firmware in Assets/jtngp/common/ngp.rom  &nbsp;&nbsp;  or your NGPC firmware in Assets/jtngpc/common/ngpc.rom
+* Games should go in the same Assets/jtngp/common   &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp; or Assets/jtngpc/common folder
