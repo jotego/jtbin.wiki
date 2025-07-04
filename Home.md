@@ -61,7 +61,7 @@ JTBIOCOM (Pocket)| 31-05-24  |  1-07-24       | Bionic Commando
 JTFLANE (Pocket) |  5-06-24  |  9-08-24       | Fast Lane
 JTSLYSPY (Pocket)| 14-06-24  |  9-08-24       | Sly Spy/Boulder Dash
 JTS18 (3)        | 18-07-24  |                | Moonwalker
-JTRIDERS         | 27-07-24  |                | Sunset Riders
+JTRIDERS (1)     | 27-07-24  |                | Sunset Riders
 JTLABRUN (Pocket)|  9-08-24  |  6-08-24       | Trick Trap (Labyrinth Runner)
 JTCIRCUS         | 30-08-24  | 20-09-24       | Circus Charlie 
 JTNGPC           | 30-08-24  |                | NeoGeoPocket Color
@@ -87,3 +87,7 @@ JTTHUNDR (3)     | 16-05-25  |                | Hopping Mappy, Wonder Momo
 JTPACLAN         | 23-05-25  |                | Pac-Land
 JTTHUNDR (4)     | 30-05-25  |                | Genpei, The Return of Ishtar
 JTTHUNDR (5)     |  6-06-25  |                | Metro Cross
+JTS18 (4)        | 13-06-25  |                | Laser Ghost
+JTS18 (5)        | 20-06-25  |                | Desert Breaker
+JTRIDERS (2)     | 27-06-25  |                | Lighting Fighters
+JTAJAX           |  4-07-25  |                | Ajax
