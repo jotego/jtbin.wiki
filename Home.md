@@ -80,6 +80,7 @@ JTFLSTORY(3)     | 21-02-25  | 16-05-25       | Victorious Nine
 JTFLSTORY(4)     |  1-03-25  | 16-05-25       | NY Captor (mouse support only)
 JTGAIDEN (2)     |  7-03-25  |  4-04-25       | Wild Fang
 JTGAIDEN (3)     | 14-03-25  |  4-04-25       | Strato Fighter/Raiga
+JTPANG           | 21-03-25  | Already Public | Dokaben 2
 JTFLSTORY(5)     |  4-04-25  | 16-05-25       | Bronx
 JTTHUNDR (1)     | 25-04-25  |                | Rolling Thunder
 JTTHUNDR (2)     |  9-05-25  |                | Sky Kid Deluxe
