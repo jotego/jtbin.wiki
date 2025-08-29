@@ -91,4 +91,5 @@ JTTHUNDR (5)     |  6-06-25  |                | Metro Cross
 JTS18 (4)        | 13-06-25  |                | Laser Ghost
 JTS18 (5)        | 20-06-25  |                | Desert Breaker
 JTRIDERS (2)     | 27-06-25  |                | Lighting Fighters
-JTAJAX           |  4-07-25  |                | Ajax
+JTAJAX           |  4-07-25  | 29-08-25       | Ajax
+JTSURATK         | 29-08-25  |                | Surprise Attack
