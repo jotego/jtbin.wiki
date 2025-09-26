@@ -93,3 +93,4 @@ JTS18 (5)        | 20-06-25  |                | Desert Breaker
 JTRIDERS (2)     | 27-06-25  |                | Lighting Fighters
 JTAJAX           |  4-07-25  | 29-08-25       | Ajax
 JTSURATK         | 29-08-25  |                | Surprise Attack
+JTRIDERS (3)     | 12-09-25  |                | Golfing Greats
