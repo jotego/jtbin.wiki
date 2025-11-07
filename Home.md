@@ -95,3 +95,4 @@ JTAJAX           |  4-07-25  | 29-08-25       | Ajax
 JTSURATK         | 29-08-25  | 07-11-25       | Surprise Attack
 JTRIDERS (3)     | 12-09-25  |                | Golfing Greats
 JTS18 (6)        | 31-10-25  |                | D.D.Crew, Hammer Away
+JTRUNGUN         | 07-11-25  |                | Run & Gun
