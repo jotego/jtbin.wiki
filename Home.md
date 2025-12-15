@@ -55,12 +55,12 @@ JTSHOUSE (2)     | 28-03-24  |  7-07-24       | Support for Galaga '88
 JTKCHAMP (Pocket)| 28-03-24  |  1-05-24       | Karate Champ
 JTCOMMND (Pocket)|  5-04-24  |  1-05-24       | Commando
 JTSHOUSE (3)     | 19-04-24  |  7-07-24       | Support for Pistol Daimyo, Dangerous Seed and Dragon Spirit
-JTS18  (1)       | 24-05-24  |                | Support for Shadow Dancer, Bloxeed
-JTS18  (2)       | 31-05-24  |                | Support for Alient Storm
+JTS18  (1)       | 24-05-24  | 12-12-25       | Support for Shadow Dancer, Bloxeed
+JTS18  (2)       | 31-05-24  | 12-12-25       | Support for Alient Storm
 JTBIOCOM (Pocket)| 31-05-24  |  1-07-24       | Bionic Commando
 JTFLANE (Pocket) |  5-06-24  |  9-08-24       | Fast Lane
 JTSLYSPY (Pocket)| 14-06-24  |  9-08-24       | Sly Spy/Boulder Dash
-JTS18 (3)        | 18-07-24  |                | Moonwalker
+JTS18 (3)        | 18-07-24  | 12-12-25       | Moonwalker
 JTRIDERS (1)     | 27-07-24  |                | Sunset Riders
 JTLABRUN (Pocket)|  9-08-24  |  6-08-24       | Trick Trap (Labyrinth Runner)
 JTCIRCUS         | 30-08-24  | 20-09-24       | Circus Charlie 
@@ -88,11 +88,11 @@ JTTHUNDR (3)     | 16-05-25  |                | Hopping Mappy, Wonder Momo
 JTPACLAN         | 23-05-25  |                | Pac-Land
 JTTHUNDR (4)     | 30-05-25  |                | Genpei, The Return of Ishtar
 JTTHUNDR (5)     |  6-06-25  |                | Metro Cross
-JTS18 (4)        | 13-06-25  |                | Laser Ghost
-JTS18 (5)        | 20-06-25  |                | Desert Breaker
+JTS18 (4)        | 13-06-25  | 12-12-25       | Laser Ghost
+JTS18 (5)        | 20-06-25  | 12-12-25       | Desert Breaker
 JTRIDERS (2)     | 27-06-25  |                | Lighting Fighters
 JTAJAX           |  4-07-25  | 29-08-25       | Ajax
 JTSURATK         | 29-08-25  | 07-11-25       | Surprise Attack
 JTRIDERS (3)     | 12-09-25  |                | Golfing Greats
-JTS18 (6)        | 31-10-25  |                | D.D.Crew, Hammer Away
+JTS18 (6)        | 31-10-25  | 12-12-25       | D.D.Crew, Hammer Away
 JTRUNGUN         | 07-11-25  |                | Run & Gun
