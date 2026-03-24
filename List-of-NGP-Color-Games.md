@@ -3,7 +3,7 @@
 | Baseball Stars Color		|
 | Big Bang Pro Wrestling		|
 | Bikkuriman 2000 Viva!		|
-| Biomotor Unitron		|
+| Biomotor Unitron/Kikou Seiki Unitron		|
 | Bust-a-Move/Puzzle Bobble Mini		|
 | Cool Boarders		|
 | Cool Cool Jam		|
@@ -20,7 +20,6 @@
 | Fatal Fury/Garo Densetsu First Contact		|
 | Ganbare Neo Poke-Kun		|
 | Infinity Cure		|
-| Kikou Seiki Unitron		|
 | The King of Fighters Battle de Paradise		|
 | The King of Fighters R-2		|
 | Koi Koi Mahjong		|
