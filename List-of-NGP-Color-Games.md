@@ -36,7 +36,7 @@
 | Neo Cherry Master		|
 | Neo Derby Champ Dayoso		|
 | Neo Dragon's Wild		|
-| Neo Geo Gup '98 Plus 		|
+| Neo Geo Cup '98 Plus 		|
 | Neo Mystery Bonus		|
 | Neo Poke Pro Yakyu		|
 | Neo Turf Masters		|
