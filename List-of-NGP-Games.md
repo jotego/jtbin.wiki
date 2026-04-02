@@ -10,6 +10,7 @@
 | Crush Roller | ○ | ○ |
 | Dark Arms | ○ | ○ |
 | Delta Warp | ○ |
+| Densetsu no Ogre Battle Gaiden | ○ |
 | Densha de Go! 2 | ○ | ○ |
 | Dive Alert Becky's Version | ○ | ○ |
 | Dive Alert Matt's Version | ○ | ○ |
@@ -40,7 +41,6 @@
 | Neo Poke Pro Yakyu | ○ |
 | Neo Turf Masters | ○ | ○ |
 | Nige-ron-pa | ○ |
-| Ogre Battle Gaiden | 
 | Pac-Man | ○ | ○ |
 | Party Mail | ○ | ○ |
 | Picture Puzzle | ○ |
