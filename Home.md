@@ -82,12 +82,12 @@ JTGAIDEN (2)     |  7-03-25  |  4-04-25       | Wild Fang
 JTGAIDEN (3)     | 14-03-25  |  4-04-25       | Strato Fighter/Raiga
 JTPANG           | 21-03-25  | Already Public | Dokaben 2
 JTFLSTORY(5)     |  4-04-25  | 16-05-25       | Bronx
-JTTHUNDR (1)     | 25-04-25  |                | Rolling Thunder
-JTTHUNDR (2)     |  9-05-25  |                | Sky Kid Deluxe
-JTTHUNDR (3)     | 16-05-25  |                | Hopping Mappy, Wonder Momo
+JTTHUNDR (1)     | 25-04-25  | 17-05-26       | Rolling Thunder
+JTTHUNDR (2)     |  9-05-25  | 17-05-26       | Sky Kid Deluxe
+JTTHUNDR (3)     | 16-05-25  | 17-05-26       | Hopping Mappy, Wonder Momo
 JTPACLAN         | 23-05-25  | 02-01-26       | Pac-Land
-JTTHUNDR (4)     | 30-05-25  |                | Genpei, The Return of Ishtar
-JTTHUNDR (5)     |  6-06-25  |                | Metro Cross
+JTTHUNDR (4)     | 30-05-25  | 17-05-26       | Genpei, The Return of Ishtar
+JTTHUNDR (5)     |  6-06-25  | 17-05-26       | Metro Cross
 JTS18 (4)        | 13-06-25  | 12-12-25       | Laser Ghost
 JTS18 (5)        | 20-06-25  | 12-12-25       | Desert Breaker
 JTRIDERS (2)     | 27-06-25  |                | Lighting Fighters
@@ -95,5 +95,5 @@ JTAJAX           |  4-07-25  | 29-08-25       | Ajax
 JTSURATK         | 29-08-25  | 07-11-25       | Surprise Attack
 JTRIDERS (3)     | 12-09-25  |                | Golfing Greats
 JTS18 (6)        | 31-10-25  | 12-12-25       | D.D.Crew, Hammer Away
-JTRUNGUN         | 07-11-25  |                | Run & Gun
+JTRUNGUN         | 07-11-25  | 17-05-26       | Run & Gun
 JTPRMR           | 02-01-26  |                | Premier Soccer
