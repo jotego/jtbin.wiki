@@ -1,7 +1,7 @@
 # How to Boot NGP/NGPC Games on MiSTer
 1. Press **F12** to open the OSD menu and select **NGP** 
 2. Choose **NeoGeo Pocket Color** for NGPC games (choose **neogeopocket** for NGP games)*
-3. Keep pressing the action button (in controller) or **Left Ctrl** (in keyboard) to navigate through the initial setup until you reach the **"Setting Finish"** screen 
+3. Keep pressing the action button (in controller) or **Left Ctrl** (in keyboard) to navigate through the initial setup until you reach the **"Settings Finished"** screen 
 4. Once the Neo Geo logo appears and the startup chime plays (you can press **Left Alt** key to skip this animation), you will arrive at the **POCKET MENU** 
 5. On the POCKET MENU screen, press and hold the P1 coin button or **%5** (in keyboard) for about 3 seconds. This _turns off_ the console, to _change cartridges_
 6. The screen will turn white. When it does, press **F12**  to open the OSD menu
