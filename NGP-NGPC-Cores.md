@@ -1,0 +1,78 @@
+# How to Boot NGP/NGPC Games on MiSTer
+1. Press **F12** to open the OSD menu and select **NGP** 
+2. Choose **NeoGeo Pocket Color** for NGPC games (choose **neogeopocket** for NGP games)*
+3. Keep pressing the action button (in controller) or **Left Ctrl** (in keyboard) to navigate through the initial setup until you reach the **"Setting Finish"** screen 
+4. Once the Neo Geo logo appears and the startup chime plays (you can press **Left Alt** key to skip this animation), you will arrive at the **POCKET MENU** 
+5. On the POCKET MENU screen, press and hold the P1 coin button or **%5** (in keyboard) for about 3 seconds. This _turns off_ the console, to _change cartridges_
+6. The screen will turn white. When it does, press **F12**  to open the OSD menu
+7. Select **Load * ngp** to bring up your game list, select the game you want and start playing!
+8. To change to another game within the same core, repeat steps 5-7
+
+*The MRA for NGPC is found in the `_Alternatives` folder while in Beta. The NGP Core does not need an MRA to run.
+
+# List of NGP games
+
+| Title | Color | Save | Black & White |Save |
+|-------|:-------:|:-------:|:-------:|:-------:|
+| Baseball Stars | ○ |   | ○ | ○ |
+| Big Bang Pro Wrestling | ○ |   | ○ |
+| Bikkuriman 2000 Viva!	| ○ |   | - | - |
+| Biomotor Unitron/Kikou Seiki Unitron | ○ | ○ | ○ |
+| Bust-a-Move/Puzzle Bobble Mini | ○ | x | ○ | ○ |
+| Cool Boarders	| ○ |   | - | - |
+| Cool Cool Jam	| ○ |   | - | - |
+| Crush Roller | ○ |   | ○ | ○ |
+| Dark Arms | ○ | ○ | ○ | ○ |
+| Delta Warp | ○ |   | - | - |
+| Densetsu no Ogre Battle Gaiden | ○ | ○ | - | - |
+| Densha de Go! 2 | ○ |   | ○ | ○ |
+| Dive Alert Becky's Version | ○ |   | ○ |
+| Dive Alert Matt's Version | ○ |   | ○ |
+| Dynamite Slugger | ○ | ○ | - | - |
+| Evolution Eternal Dungeons | ○ |   | - | - |
+| Fantastic Night Dreams/Cotton	| ○ |   | ○ |
+| Faselei! | ○ | x | ○ |
+| Fatal Fury/Garo Densetsu First Contact | ○ | ○ | ○ | ○ |
+| Ganbare Neo Poke-Kun | ○ | x | - | - |
+| Infinity Cure | ○ |   | - | - |
+| The King of Fighters Battle de Paradise | ○ | ○ | - | - |
+| The King of Fighters R-2 | ○ |   | ○ |
+| Koi Koi Mahjong | ○ | ○ | - | - |
+| The Last Blade | ○ | ○ | - | - |
+| Magical Drop | ○ | ○ | ○ |
+| Memories Off Pure | ○ | ○ | - | - |
+| Metal Slug 1st Mission | ○ | ○ | ○ |
+| Metal Slug 2nd Mission | ○ | ○ | - | - |
+| Mezase! Kanji-o | ○ |   | - | - |
+| Mizuki Shigeru Yokai Shashinkan | ○ | ○ | - | - |
+| Neo 21 | ○ | ○ | ○ | ○ |
+| Neo Baccarat | ○ | ○ | ○ |
+| Neo Cherry Master | ○ | ○ | ○ |
+| Neo Derby Champ Dayoso | ○ |   | ○ | ○ |
+| Neo Dragon's Wild | ○ |   | ○ |
+| Neo Geo Cup '98 Plus | ○ |   | ○ |
+| Neo Mystery Bonus | ○ | ○ | ○ |
+| Neo Poke Pro Yakyu | ○ | ○ | - | - |
+| Neo Turf Masters | ○ | x | ○ |
+| Nige-ron-pa | ○ | ○ | - | - |
+| Pac-Man | ○ |   | ○ |
+| Party Mail | ○ | ○ | ○ | ○ |
+| Picture Puzzle | ○ | ○ | - | - |
+| Pocket Love If | ○ |   | ○ |
+| Pocket Reversi | ○ |   | - | - |
+| Pocket Tennis	| ○ |   | ○ |
+| Puyo Pop | ○ | ○ | ○ | ○ |
+| Puzzle Link | ○ |   | ○ | ○ |
+| Puzzle Link 2	| ○ | ○ | - | - |
+| Rockman Battle & Fighters | ○ |   | ○ |
+| Samurai Shodown! | ○ |   | ○ |
+| Samurai Shodown! 2 | ○ | ○ | ○ | ○ |
+| Shogi no Tatsujin | ○ |   | ○ |
+| SNK Gals' Fighters | ○ |   | ○ |
+| SNK vs Capcom Card Fighter's Clash Capcom Ver. | ○ | x | ○ | ○ |
+| SNK vs Capcom Card Fighter's Clash SNK Ver. | ○ | ○ | ○ | ○ |
+| SNK vs Capcom Card Fighter's Clash 2 | ○ | ○ | - | - |
+| SNK vs Capcom Match of the Millennium	| ○ |   | - | - |
+| Sonic the Hedgehog Pocket Adventure | ○ | ○ | - | - |
+| Soreike! Hanafuda Dojo | ○ |   | - | - |
+
