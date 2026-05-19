@@ -10,6 +10,9 @@
 
 *The MRA for NGPC is found in the `_Alternatives` folder while in Beta. The NGP Core does not need an MRA to run.
 
+# Saving games
+
+
 # List of NGP games
 
 | Title | Color | Save | Black & White |Save |
