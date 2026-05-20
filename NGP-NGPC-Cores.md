@@ -3,7 +3,7 @@
 2. Choose **NeoGeo Pocket Color** for NGPC games (choose **neogeopocket** for NGP games)*
 3. Keep pressing the action button (in controller) or **Left Ctrl** (in keyboard) to navigate through the initial setup until you reach the **"Settings Finished"** screen 
 4. Once the Neo Geo logo appears and the startup chime plays (you can press **Left Alt** key to skip this animation), you will arrive at the **POCKET MENU** 
-5. On the POCKET MENU screen, press and hold the P1 coin button or **%5** (in keyboard) for about 3 seconds. This _turns off_ the console, to _change cartridges_
+5. On the **POCKET MENU** screen, press and hold the P1 coin button or **%5** (in keyboard) for about 3 seconds. This _turns off_ the console, to _change cartridges_
 6. The screen will turn white. When it does, press **F12**  to open the OSD menu
 7. Select **Load * ngp** to bring up your game list, select the game you want and start playing!
 8. To change to another game within the same core, repeat steps 5-7
@@ -25,6 +25,17 @@ Once you launch a game, you can manage your progress via the **AUTOSAVE (ON/OFF)
 1. After playing for a while, press **F12**. A **"Saving..."** notification will briefly appear on the screen, indicating that your progress has been successfully written
 2. Depending on the game, this will either perform a real-time save (capturing your exact current state) or update the game's built-in "Continue" feature
 
+# How to Boot NGP/NGPC Games on Analogue Pocket
+<img width="402" height="674" alt="Button&#39;s names Analogue Pocket" src="https://github.com/user-attachments/assets/bbcf0ed7-75b8-46c4-bb9f-0afc108febe8" />
+
+1. Press the **B** button to confirm and select the game you want to play, and press the **B** button to launch it
+2. Keep pressing the **A** button to navigate through the initial setup until you reach the **"Settings Finished"** screen
+3. Once the Neo Geo logo appears and the startup chime plays (you can press **B** button to skip this animation), you will arrive at the **POCKET MENU** 
+4. On the **POCKET MENU** screen, press and hold the **coin** button for about 3 seconds
+5. The screen will turn white. When it does, press **OS menu** button to open the OSD menu
+6. Select **Core Settings** and press the **B** button, select **Load Cartridge** and press the **B** button
+7. Select the game you want and start playing!
+8. To change to another game within the same core, repeat steps 4-6
 
 # List of NGP games
 
