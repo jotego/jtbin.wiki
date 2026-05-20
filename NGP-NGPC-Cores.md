@@ -11,6 +11,19 @@
 *The MRA for NGPC is found in the `_Alternatives` folder while in Beta. The NGP Core does not need an MRA to run.
 
 # Saving games on MiSTer
+Once you launch a game, you can manage your progress via the **AUTOSAVE (ON/OFF)** toggle in the menu:
+
+* **When AUTOSAVE is ON:**
+  The core will automatically trigger a save state (as described in Step 1) when existing save data is detected
+* **When AUTOSAVE is OFF:**
+  You must manually open the OSD menu and select **"Save Backup RAM"** to write your progress
+* **In-Game Save Prompts:**
+  If a game prompts you to save within its own menu, always choose **"Yes"**. Afterwards, be sure to open the OSD menu so that this progress can be properly restored later
+* **Restoring Data:**
+  Successfully saved data will be automatically restored the next time you boot the game
+
+1. After playing for a while, press **F12**. A **"Saving..."** notification will briefly appear on the screen, indicating that your progress has been successfully written
+2. Depending on the game, this will either perform a real-time save (capturing your exact current state) or update the game's built-in "Continue" feature
 
 
 # List of NGP games
