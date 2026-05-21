@@ -37,6 +37,14 @@ Once you launch a game, you can manage your progress via the **AUTOSAVE (ON/OFF)
 7. Select the game you want and start playing!
 8. To change to another game within the same core, repeat steps 4-6
 
+# NGP Color Games in Analogue Pocket
+
+For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores, you will need the following files: 
+
+* Copy the new beta.bin to Assets/jtpatreon/common (only for jtngpc)
+* Put your NGP firmware in Assets/jtngp/common/ngp.rom or your NGPC firmware in Assets/jtngpc/common/ngpc.rom
+* Games should go in the same Assets/jtngp/common  or Assets/jtngpc/common folder
+
 # List of NGP games
 
 | Title | Color | Save | Black & White |Save |
