@@ -8,7 +8,7 @@
 7. Select **Load * ngp** to bring up your game list, select the game you want and start playing!
 8. To change to another game within the same core, repeat steps 5-7
 
-Place your game files in the folder games/NeoGeoPocket together with the firmware. Name the firmware file boot.rom.
+Place your game files in the folder `games/NeoGeoPocket` together with the firmware. Name the firmware file `boot.rom`.
 
 *The MRA for NGPC is found in the `_Alternatives` folder while in Beta. The NGP Core does not need an MRA to run.
 
