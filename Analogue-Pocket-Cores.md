@@ -85,7 +85,3 @@ For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores
 * Copy the new beta.bin to Assets/jtpatreon/common (only for jtngpc)
 * Put your NGP firmware in Assets/jtngp/common/ngp.rom or your NGPC firmware in Assets/jtngpc/common/ngpc.rom
 * Games should go in the same Assets/jtngp/common  or Assets/jtngpc/common folder
-
-# CPS2 Service Menu Guide
-Some options in the CPS2 service menu require pressing both P1 and P2 buttons simultaneously. 
-In handheld mode, you can trigger this by pressing L + R + P1 Start, eliminating the need for an Analogue Dock and two external controllers. 
