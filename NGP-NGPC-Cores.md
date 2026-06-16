@@ -113,3 +113,6 @@ For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores
 | Sonic the Hedgehog Pocket Adventure | ○ | ○ | - | - |
 | Soreike! Hanafuda Dojo | ○ |   | - | - |
 
+# Not all NGPC games are currently playable
+For more details, please see this issue;
+https://github.com/jotego/jtcores/issues/1068 
