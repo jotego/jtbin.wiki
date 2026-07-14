@@ -49,7 +49,7 @@ For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores
 
 # List of NGP games
 
-| Title | Color | Save | Black & White |Save |
+| Title | Color | Save on MiSTer | Black & White |Save on MiSTer |
 |-------|:-------:|:-------:|:-------:|:-------:|
 | Baseball Stars | ○ |   | ○ | ○ |
 | Big Bang Pro Wrestling | ○ |   | ○ |
