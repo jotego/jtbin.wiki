@@ -48,7 +48,7 @@ For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores
 * Games should go in the same Assets/jtngp/common  or Assets/jtngpc/common folder
 
 # List of NGP games
-
+✓ = Supported, - = Not Supported, ? = Unconfirmed
 | Title | Color | Save on MiSTer | Black & White |Save on MiSTer |
 |-------|:-------:|:-------:|:-------:|:-------:|
 | Baseball Stars | ○ |   | ○ | ○ |
