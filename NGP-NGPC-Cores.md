@@ -85,8 +85,8 @@ For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores
 | Neo 21 | ✓ | ✓ | ✓ | ✓ |
 | Neo Baccarat | ✓ | ✓ | ✓ | ? |
 | Neo Cherry Master | ✓ | ✓ | ✓ | ? |
-| Neo Derby Champ Dayoso | ✓ | ? | | ✓ | ✓ |
-| Neo Dragon's Wild | ✓ | ? | | ✓ | ? |
+| Neo Derby Champ Dayoso | ✓ | ? | ✓ | ✓ |
+| Neo Dragon's Wild | ✓ | ? | ✓ | ? |
 | Neo Geo Cup '98 Plus | ✓ | ? | ✓ | ? |
 | Neo Mystery Bonus | ✓ | ✓ | ✓ | ? |
 | Neo Poke Pro Yakyu | ✓ | ✓ | N/A | N/A |
