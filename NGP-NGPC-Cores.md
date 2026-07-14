@@ -48,70 +48,70 @@ For playing Neo Geo Pocket or Neo Geo Pocket Color in the jtngp and jtngpc cores
 * Games should go in the same Assets/jtngp/common  or Assets/jtngpc/common folder
 
 # List of NGP games
-✓ = Supported, - = Not Supported, ? = Unconfirmed
+✓ = Supported, - = Not Supported, ? = Unconfirmed, N/A = Not Applicable
 | Title | Color | Save on MiSTer | Black & White |Save on MiSTer |
 |-------|:-------:|:-------:|:-------:|:-------:|
-| Baseball Stars | ✓ |   | ✓ | ✓ |
-| Big Bang Pro Wrestling | ✓ |   | ✓ |
-| Bikkuriman 2000 Viva!	| ✓ |   | - | - |
-| Biomotor Unitron/Kikou Seiki Unitron | ✓ | ✓ | ✓ |
-| Bust-a-Move/Puzzle Bobble Mini | ✓ | x | ✓ | ✓ |
-| Cool Boarders	| ✓ |   | - | - |
-| Cool Cool Jam	| ✓ |   | - | - |
-| Crush Roller | ✓ |   | ✓ | ✓ |
+| Baseball Stars | ✓ | ? | ✓ | ✓ |
+| Big Bang Pro Wrestling | ✓ | ? | ✓ | ? |
+| Bikkuriman 2000 Viva!	| ✓ | ? | N/A | N/A |
+| Biomotor Unitron/Kikou Seiki Unitron | ✓ | ✓ | ✓ | ? |
+| Bust-a-Move/Puzzle Bobble Mini | ✓ | - | ✓ | ✓ |
+| Cool Boarders	| ✓ | ? | N/A | N/A |
+| Cool Cool Jam	| ✓ | ? | N/A | N/A |
+| Crush Roller | ✓ | ? | ✓ | ✓ |
 | Dark Arms | ✓ | ✓ | ✓ | ✓ |
-| Delta Warp | ✓ |   | - | - |
-| Densetsu no Ogre Battle Gaiden | ✓ | ✓ | - | - |
-| Densha de Go! 2 | ✓ |   | ✓ | ✓ |
-| Dive Alert Becky's Version | ✓ |   | ✓ |
-| Dive Alert Matt's Version | ✓ |   | ✓ |
-| Dynamite Slugger | ✓ | ✓ | - | - |
-| Evolution Eternal Dungeons | ✓ |   | - | - |
-| Fantastic Night Dreams/Cotton	| ✓ |   | ✓ |
-| Faselei! | ✓ | x | ✓ |
+| Delta Warp | ✓ | ? | N/A | N/A |
+| Densetsu no Ogre Battle Gaiden | ✓ | ✓ | N/A | N/A |
+| Densha de Go! 2 | ✓ | ? | ✓ | ✓ |
+| Dive Alert Becky's Version | ✓ | ? | ✓ | ? |
+| Dive Alert Matt's Version | ✓ | ? | ✓ | ? |
+| Dynamite Slugger | ✓ | ✓ | N/A | N/A |
+| Evolution Eternal Dungeons | ✓ | ? | N/A | N/A |
+| Fantastic Night Dreams/Cotton	| ✓ | ? | ✓ | ? |
+| Faselei! | ✓ | - | ✓ | ? |
 | Fatal Fury/Garo Densetsu First Contact | ✓ | ✓ | ✓ | ✓ |
-| Ganbare Neo Poke-Kun | ✓ | x | - | - |
-| Infinity Cure | ✓ |   | - | - |
-| The King of Fighters Battle de Paradise | ✓ | ✓ | - | - |
-| The King of Fighters R-2 | ✓ |   | ✓ |
-| Koi Koi Mahjong | ✓ | ✓ | - | - |
-| The Last Blade | ✓ | ✓ | - | - |
-| Magical Drop | ✓ | ✓ | ✓ |
-| Memories Off Pure | ✓ | ✓ | - | - |
-| Metal Slug 1st Mission | ✓ | ✓ | ✓ |
-| Metal Slug 2nd Mission | ✓ | ✓ | - | - |
-| Mezase! Kanji- | ✓ | ✓ |   | - | - |
-| Mizuki Shigeru Yokai Shashinkan | ✓ | ✓ | - | - |
+| Ganbare Neo Poke-Kun | ✓ | - | N/A | N/A |
+| Infinity Cure | ✓ | ? | N/A | N/A |
+| The King of Fighters Battle de Paradise | ✓ | ✓ | N/A | N/A |
+| The King of Fighters R-2 | ✓ | ? | ✓ | ? |
+| Koi Koi Mahjong | ✓ | ✓ | N/A | N/A |
+| The Last Blade | ✓ | ✓ | N/A | N/A |
+| Magical Drop | ✓ | ✓ | ✓ | ? |
+| Memories Off Pure | ✓ | ✓ | N/A | N/A |
+| Metal Slug 1st Mission | ✓ | ✓ | ✓ | ? |
+| Metal Slug 2nd Mission | ✓ | ✓ | N/A | N/A |
+| Mezase! Kanji-O | ✓ | ? | N/A | N/A |
+| Mizuki Shigeru Yokai Shashinkan | ✓ | ✓ | N/A | N/A |
 | Neo 21 | ✓ | ✓ | ✓ | ✓ |
-| Neo Baccarat | ✓ | ✓ | ✓ |
-| Neo Cherry Master | ✓ | ✓ | ✓ |
-| Neo Derby Champ Dayoso | ✓ |   | ✓ | ✓ |
-| Neo Dragon's Wild | ✓ |   | ✓ |
-| Neo Geo Cup '98 Plus | ✓ |   | ✓ |
-| Neo Mystery Bonus | ✓ | ✓ | ✓ |
-| Neo Poke Pro Yakyu | ✓ | ✓ | - | - |
-| Neo Turf Masters | ✓ | x | ✓ |
-| Nige-ron-pa | ✓ | ✓ | - | - |
-| Pac-Man | ✓ |   | ✓ |
+| Neo Baccarat | ✓ | ✓ | ✓ | ? |
+| Neo Cherry Master | ✓ | ✓ | ✓ | ? |
+| Neo Derby Champ Dayoso | ✓ | ? | | ✓ | ✓ |
+| Neo Dragon's Wild | ✓ | ? | | ✓ | ? |
+| Neo Geo Cup '98 Plus | ✓ | ? | ✓ | ? |
+| Neo Mystery Bonus | ✓ | ✓ | ✓ | ? |
+| Neo Poke Pro Yakyu | ✓ | ✓ | N/A | N/A |
+| Neo Turf Masters | ✓ | - | ✓ | ? |
+| Nige-ron-pa | ✓ | ✓ | N/A | N/A |
+| Pac-Man | ✓ | ? | ✓ | ? |
 | Party Mail | ✓ | ✓ | ✓ | ✓ |
-| Picture Puzzle | ✓ | ✓ | - | - |
-| Pocket Love If | ✓ |   | ✓ |
-| Pocket Reversi | ✓ |   | - | - |
-| Pocket Tennis	| ✓ |   | ✓ |
+| Picture Puzzle | ✓ | ✓ | N/A | N/A |
+| Pocket Love If | ✓ | ? | ✓ | ? |
+| Pocket Reversi | ✓ | ? | N/A | N/A |
+| Pocket Tennis	| ✓ | ? | ✓ | ? |
 | Puyo Pop | ✓ | ✓ | ✓ | ✓ |
-| Puzzle Link | ✓ |   | ✓ | ✓ |
-| Puzzle Link 2	| ✓ | ✓ | - | - |
-| Rockman Battle & Fighters | ✓ |   | ✓ |
-| Samurai Shodown! | ✓ |   | ✓ |
+| Puzzle Link | ✓ | ? | ✓ | ✓ |
+| Puzzle Link 2	| ✓ | ✓ | N/A | N/A |
+| Rockman Battle & Fighters | ✓ | ? | ✓ | ? |
+| Samurai Shodown! | ✓ | ? | ✓ | ? |
 | Samurai Shodown! 2 | ✓ | ✓ | ✓ | ✓ |
-| Shogi no Tatsujin | ✓ |   | ✓ |
-| SNK Gals' Fighters | ✓ |   | ✓ |
-| SNK vs Capcom Card Fighter's Clash Capcom Ver. | ✓ | x | ✓ | ✓ |
+| Shogi no Tatsujin | ✓ | ? | ✓ | ? |
+| SNK Gals' Fighters | ✓ | ? | ✓ | ? |
+| SNK vs Capcom Card Fighter's Clash Capcom Ver. | ✓ | - | ✓ | ✓ |
 | SNK vs Capcom Card Fighter's Clash SNK Ver. | ✓ | ✓ | ✓ | ✓ |
-| SNK vs Capcom Card Fighter's Clash 2 | ✓ | ✓ | - | - |
-| SNK vs Capcom Match of the Millennium	| ✓ |   | - | - |
-| Sonic the Hedgehog Pocket Adventure | ✓ | ✓ | - | - |
-| Soreike! Hanafuda Dojo | ✓ |   | - | - |
+| SNK vs Capcom Card Fighter's Clash 2 | ✓ | ✓ | N/A | N/A |
+| SNK vs Capcom Match of the Millennium	| ✓ | ? | N/A | N/A |
+| Sonic the Hedgehog Pocket Adventure | ✓ | ✓ | N/A | N/A |
+| Soreike! Hanafuda Dojo | ✓ | ? | N/A | N/A |
 
 # Not all NGPC games are currently playable
 For more details, please see this issue;
