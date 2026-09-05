@@ -61,10 +61,10 @@ JTBIOCOM (Pocket)| 31-05-24  |  1-07-24       | Bionic Commando
 JTFLANE (Pocket) |  5-06-24  |  9-08-24       | Fast Lane
 JTSLYSPY (Pocket)| 14-06-24  |  9-08-24       | Sly Spy/Boulder Dash
 JTS18 (3)        | 18-07-24  | 12-12-25       | Moonwalker
-JTRIDERS (1)     | 27-07-24  |                | Sunset Riders
+JTRIDERS (1)     | 27-07-24  |  9-08-26       | Sunset Riders
 JTLABRUN (Pocket)|  9-08-24  |  6-08-24       | Trick Trap (Labyrinth Runner)
 JTCIRCUS         | 30-08-24  | 20-09-24       | Circus Charlie 
-JTNGPC           | 30-08-24  |                | NeoGeoPocket Color
+JTNGPC           | 30-08-24  |  9-08-26       | NeoGeoPocket Color
 JTWWFSS          |  6-09-24  |  8-11-24       | WWWF SuperStars
 JTRUMBLE (Pocket)| 15-09-24  | 11-10-24       | The Speed Rumbler
 JTMIDRES (Pocket)| 20-09-24  |  8-11-24       | Midnight Resistance
@@ -90,10 +90,21 @@ JTTHUNDR (4)     | 30-05-25  | 17-05-26       | Genpei, The Return of Ishtar
 JTTHUNDR (5)     |  6-06-25  | 17-05-26       | Metro Cross
 JTS18 (4)        | 13-06-25  | 12-12-25       | Laser Ghost
 JTS18 (5)        | 20-06-25  | 12-12-25       | Desert Breaker
-JTRIDERS (2)     | 27-06-25  |                | Lighting Fighters
+JTRIDERS (2)     | 27-06-25  |  9-08-26       | Lighting Fighters
 JTAJAX           |  4-07-25  | 29-08-25       | Ajax
 JTSURATK         | 29-08-25  | 07-11-25       | Surprise Attack
-JTRIDERS (3)     | 12-09-25  |                | Golfing Greats
+JTRIDERS (3)     | 12-09-25  |  9-08-26       | Golfing Greats
 JTS18 (6)        | 31-10-25  | 12-12-25       | D.D.Crew, Hammer Away
 JTRUNGUN         | 07-11-25  | 17-05-26       | Run & Gun
-JTPRMR           | 02-01-26  |                | Premier Soccer
+JTPRMR           | 02-01-26  | 24-07-26       | Premier Soccer
+JTCAL50          | 13-03-26  |                | Caliber 50
+JTCPS3           | 16-05-26  |                | Street Fighter III, JoJo's Bizarre Adventure, Red Earth
+JTGRAD3          | 16-05-26  |                | Gradius III
+JTDDRBL          |  5-07-26  |  9-08-26       | Double Dribble
+JTGAE1           |  5-07-26  |  4-09-26       | Big Karnak, Biomechanical Toy, Squash, Thunder Hoop
+JTBLKOUT         | 17-07-26  |                | Block Out
+JTGALS           | 17-07-26  |                | Gals Panic
+JTPKTGAL         | 24-07-26  |  4-09-26       | Pocket Gal, Super Pool III
+JTRASTAN         | 24-07-26  |                | Rastan, Rainbow Islands, Operation Wolf
+JTVLFIED         | 16-08-26  |                | Volfied
+JTTAITOX         |  4-09-26  |                | Superman, Twin Hawk, Daisenpu, Gigandes, Balloon Brothers
