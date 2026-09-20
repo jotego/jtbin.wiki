@@ -108,3 +108,6 @@ JTPKTGAL         | 24-07-26  |  4-09-26       | Pocket Gal, Super Pool III
 JTRASTAN         | 24-07-26  |                | Rastan, Rainbow Islands, Operation Wolf
 JTVLFIED         | 16-08-26  |                | Volfied
 JTTAITOX         |  4-09-26  |                | Superman, Twin Hawk, Daisenpu, Gigandes, Balloon Brothers
+JTHARIER (1)     |  7-09-26  |                | Space Harrier, Enduro Racer
+JTHARIER (2)     | 20-09-26  |                | Hang-On
+JTTHUNDR (6)     | 20-09-26  | Already Public | Alien Sector / Baraduke
