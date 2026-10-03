@@ -102,12 +102,14 @@ JTCPS3           | 16-05-26  |                | Street Fighter III, JoJo's Bizar
 JTGRAD3          | 16-05-26  |                | Gradius III
 JTDDRBL          |  5-07-26  |  9-08-26       | Double Dribble
 JTGAE1           |  5-07-26  |  4-09-26       | Big Karnak, Biomechanical Toy, Squash, Thunder Hoop
-JTBLKOUT         | 17-07-26  |                | Block Out
+JTBLKOUT         | 17-07-26  | 27-09-26       | Block Out
 JTGALS           | 17-07-26  |                | Gals Panic
 JTPKTGAL         | 24-07-26  |  4-09-26       | Pocket Gal, Super Pool III
-JTRASTAN         | 24-07-26  |                | Rastan, Rainbow Islands, Operation Wolf
-JTVLFIED         | 16-08-26  |                | Volfied
+JTRASTAN         | 24-07-26  | 02-10-26       | Rastan, Rainbow Islands, Operation Wolf
+JTVLFIED         | 16-08-26  | 27-09-26       | Volfied
 JTTAITOX         |  4-09-26  |                | Superman, Twin Hawk, Daisenpu, Gigandes, Balloon Brothers
 JTHARIER (1)     |  7-09-26  |                | Space Harrier, Enduro Racer
 JTHARIER (2)     | 20-09-26  |                | Hang-On
 JTTHUNDR (6)     | 20-09-26  | Already Public | Alien Sector / Baraduke
+JTWARDNR         | 27-09-26  |                | Wardner, Pyros
+JTSIMSON (4)     |  2-10-26  |                | Escape Kids
