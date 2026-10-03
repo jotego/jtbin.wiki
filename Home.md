@@ -113,3 +113,4 @@ JTHARIER (2)     | 20-09-26  |                | Hang-On
 JTTHUNDR (6)     | 20-09-26  | Already Public | Alien Sector / Baraduke
 JTWARDNR         | 27-09-26  |                | Wardner, Pyros
 JTSIMSON (4)     |  2-10-26  |                | Escape Kids
+JTSKYKID         |  2-10-26  | Already Public | Dragon Buster, Sky Kid
