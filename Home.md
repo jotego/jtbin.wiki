@@ -97,13 +97,13 @@ JTRIDERS (3)     | 12-09-25  |  9-08-26       | Golfing Greats
 JTS18 (6)        | 31-10-25  | 12-12-25       | D.D.Crew, Hammer Away
 JTRUNGUN         | 07-11-25  | 17-05-26       | Run & Gun
 JTPRMR           | 02-01-26  | 24-07-26       | Premier Soccer
-JTCAL50          | 13-03-26  |                | Caliber 50
+JTCAL50          | 13-03-26  | 11-10-26       | Caliber 50
 JTCPS3           | 16-05-26  |                | Street Fighter III, JoJo's Bizarre Adventure, Red Earth
 JTGRAD3          | 16-05-26  |                | Gradius III
 JTDDRBL          |  5-07-26  |  9-08-26       | Double Dribble
 JTGAE1           |  5-07-26  |  4-09-26       | Big Karnak, Biomechanical Toy, Squash, Thunder Hoop
 JTBLKOUT         | 17-07-26  | 27-09-26       | Block Out
-JTGALS           | 17-07-26  |                | Gals Panic
+JTGALS           | 17-07-26  | 11-10-26       | Gals Panic
 JTPKTGAL         | 24-07-26  |  4-09-26       | Pocket Gal, Super Pool III
 JTRASTAN         | 24-07-26  | 02-10-26       | Rastan, Rainbow Islands, Operation Wolf
 JTVLFIED         | 16-08-26  | 27-09-26       | Volfied
@@ -116,5 +116,5 @@ JTSIMSON (4)     |  2-10-26  |                | Escape Kids
 JTSKYKID         |  2-10-26  | Already Public | Dragon Buster, Sky Kid
 JT88GAME         | 11-10-26  |                | ’88 Games, Konami ’88, Hyper Sports Special
 JTROLLER         | 11-10-26  |                | Rollergames
-JTKTIGER         | 11-10-26  | Already Public | Flying Shark / Hishou Zame / Sky Shark, Twin Cobra / Kyukyoku Tiger
+JTKTIGER         | 11-10-26  |                | Flying Shark / Hishou Zame / Sky Shark, Twin Cobra / Kyukyoku Tiger
 JTSLAP           | 11-10-26  | Already Public | Slap Fight / Alcon, Tiger-Heli (MiST, SiDi, SiDi128)
