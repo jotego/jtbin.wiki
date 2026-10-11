@@ -114,3 +114,7 @@ JTTHUNDR (6)     | 20-09-26  | Already Public | Alien Sector / Baraduke
 JTWARDNR         | 27-09-26  |                | Wardner, Pyros
 JTSIMSON (4)     |  2-10-26  |                | Escape Kids
 JTSKYKID         |  2-10-26  | Already Public | Dragon Buster, Sky Kid
+JT88GAME         | 11-10-26  |                | ’88 Games, Konami ’88, Hyper Sports Special
+JTROLLER         | 11-10-26  |                | Rollergames
+JTKTIGER         | 11-10-26  | Already Public | Flying Shark / Hishou Zame / Sky Shark, Twin Cobra / Kyukyoku Tiger
+JTSLAP           | 11-10-26  | Already Public | Slap Fight / Alcon, Tiger-Heli (MiST, SiDi, SiDi128)
