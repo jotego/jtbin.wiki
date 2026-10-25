@@ -112,9 +112,11 @@ JTHARIER (1)     |  7-09-26  |                | Space Harrier, Enduro Racer
 JTHARIER (2)     | 20-09-26  |                | Hang-On
 JTTHUNDR (6)     | 20-09-26  | Already Public | Alien Sector / Baraduke
 JTWARDNR         | 27-09-26  |                | Wardner, Pyros
-JTSIMSON (4)     |  2-10-26  |                | Escape Kids
+JTSIMSON (4)     |  2-10-26  | 25-10-26       | Escape Kids
 JTSKYKID         |  2-10-26  | Already Public | Dragon Buster, Sky Kid
 JT88GAME         | 12-10-26  |                | ’88 Games, Konami ’88, Hyper Sports Special
 JTROLLER         | 12-10-26  |                | Rollergames
 JTKTIGER         | 12-10-26  |                | Flying Shark / Hishou Zame / Sky Shark, Twin Cobra / Kyukyoku Tiger
 JTSLAP           | 12-10-26  | Already Public | Slap Fight / Alcon, Tiger-Heli (MiST, SiDi, SiDi128)
+JTARBLST         | 25-10-26  | Already Public | Arbalester, Meta Fox
+JTNARC           | 25-10-26  | Already Public | Narc (MiSTer)
