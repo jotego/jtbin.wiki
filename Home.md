@@ -120,3 +120,5 @@ JTKTIGER         | 12-10-26  |                | Flying Shark / Hishou Zame / Sky
 JTSLAP           | 12-10-26  | Already Public | Slap Fight / Alcon, Tiger-Heli (MiST, SiDi, SiDi128)
 JTARBLST         | 25-10-26  | Already Public | Arbalester, Meta Fox
 JTNARC           | 25-10-26  | Already Public | Narc (MiSTer)
+JTMZONE          | 15-11-26  |                | Mega Zone
+JTMEIKYU         | 15-11-26  |                | Meikyu Jima / Kickle Cubele
