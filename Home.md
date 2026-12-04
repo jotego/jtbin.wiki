@@ -99,7 +99,7 @@ JTRUNGUN         | 07-11-25  | 17-05-26       | Run & Gun
 JTPRMR           | 02-01-26  | 24-07-26       | Premier Soccer
 JTCAL50          | 13-03-26  | 12-10-26       | Caliber 50
 JTCPS3           | 16-05-26  |                | Street Fighter III, JoJo's Bizarre Adventure, Red Earth
-JTGRAD3          | 16-05-26  |                | Gradius III
+JTGRAD3          | 16-05-26  | 04-12-26       | Gradius III
 JTDDRBL          |  5-07-26  |  9-08-26       | Double Dribble
 JTGAE1           |  5-07-26  |  4-09-26       | Big Karnak, Biomechanical Toy, Squash, Thunder Hoop
 JTBLKOUT         | 17-07-26  | 27-09-26       | Block Out
@@ -111,14 +111,17 @@ JTTAITOX         |  4-09-26  |                | Superman, Twin Hawk, Daisenpu, G
 JTHARIER (1)     |  7-09-26  |                | Space Harrier, Enduro Racer
 JTHARIER (2)     | 20-09-26  |                | Hang-On
 JTTHUNDR (6)     | 20-09-26  | Already Public | Alien Sector / Baraduke
-JTWARDNR         | 27-09-26  |                | Wardner, Pyros
+JTWARDNR         | 27-09-26  | 04-12-26       | Wardner, Pyros
 JTSIMSON (4)     |  2-10-26  | 25-10-26       | Escape Kids
 JTSKYKID         |  2-10-26  | Already Public | Dragon Buster, Sky Kid
-JT88GAME         | 12-10-26  |                | ’88 Games, Konami ’88, Hyper Sports Special
-JTROLLER         | 12-10-26  |                | Rollergames
-JTKTIGER         | 12-10-26  |                | Flying Shark / Hishou Zame / Sky Shark, Twin Cobra / Kyukyoku Tiger
+JT88GAME         | 12-10-26  | 04-12-26       | ’88 Games, Konami ’88, Hyper Sports Special
+JTROLLER         | 12-10-26  | 04-12-26       | Rollergames
+JTKTIGER         | 12-10-26  | 04-12-26       | Flying Shark / Hishou Zame / Sky Shark, Twin Cobra / Kyukyoku Tiger
 JTSLAP           | 12-10-26  | Already Public | Slap Fight / Alcon, Tiger-Heli (MiST, SiDi, SiDi128)
 JTARBLST         | 25-10-26  | Already Public | Arbalester, Meta Fox
 JTNARC           | 25-10-26  | Already Public | Narc (MiSTer)
-JTMZONE          | 15-11-26  |                | Mega Zone
+JTMZONE          | 15-11-26  | 04-12-26       | Mega Zone
 JTMEIKYU         | 15-11-26  |                | Meikyu Jima / Kickle Cubele
+JTNEMSIS         | 04-12-26  |                | Nemesis / Gradius, Konami GT
+JTPOLE           | 04-12-26  |                | Pole Position, Pole Position II, Top Racer
+JTBOMBJACK       | 04-12-26  |                | Bomb Jack
