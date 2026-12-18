@@ -125,3 +125,4 @@ JTMEIKYU         | 15-11-26  |                | Meikyu Jima / Kickle Cubele
 JTNEMSIS         | 04-12-26  |                | Nemesis / Gradius, Konami GT
 JTPOLE           | 04-12-26  |                | Pole Position, Pole Position II, Top Racer
 JTBOMBJACK       | 04-12-26  |                | Bomb Jack
+JTSYS1           | 18-12-26  |                | Wonder Boy in Monster Land, Choplifter, Wonder Boy, Flicky, Pitfall II, Sega Ninja and other Sega System 1/2 games
